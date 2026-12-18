@@ -1,0 +1,142 @@
+{
+  "chefInitial": "C",
+  "servings": 4,
+  "main": [
+    "CHICKEN_DRUMSTICK"
+  ],
+  "uses": [
+    "CHICKEN_DRUMSTICK",
+    "HERBAL_PACK",
+    "RICE_WINE",
+    "RED_DATES",
+    "GOJI",
+    "GINGER"
+  ],
+  "category": [
+    "TONIC",
+    "SOUP"
+  ],
+  "cookware": "STEAMER",
+  "en": {
+    "name": "Rice Wine Herbal Chicken (燒酒雞)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "Chicken drumsticks, chopped",
+            "amount": 600,
+            "unit": "g"
+          },
+          {
+            "name": "燒酒雞 herbal pack",
+            "amount": 1,
+            "unit": "pack"
+          },
+          {
+            "name": "Rice wine",
+            "amount": 600,
+            "unit": "ml"
+          },
+          {
+            "name": "Water",
+            "amount": 300,
+            "unit": "ml"
+          },
+          {
+            "name": "Ginger",
+            "amount": 5,
+            "unit": "slices"
+          },
+          {
+            "name": "Red dates",
+            "amount": 6,
+            "unit": "pcs"
+          },
+          {
+            "name": "Goji berries",
+            "amount": 1,
+            "unit": "tbsp"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Blanch the chicken for 1–2 minutes and rinse. Rinse the herbs quickly; slit the red dates."
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "Put the chicken, herbs, ginger, red dates, rice wine and water into the inner pot.",
+          "Add 2 cups of water to the outer pot and cook until the switch pops up; rest 10 minutes.",
+          "Add the goji berries for the last few minutes. No salt needed — the herbs and wine carry it. Like 麻油雞, this keeps most of its alcohol: not for kids or drivers."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "燒酒雞",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "棒棒腿（剁塊）",
+            "amount": 600,
+            "unit": "克"
+          },
+          {
+            "name": "燒酒雞藥包",
+            "amount": 1,
+            "unit": "包"
+          },
+          {
+            "name": "米酒",
+            "amount": 600,
+            "unit": "毫升"
+          },
+          {
+            "name": "水",
+            "amount": 300,
+            "unit": "毫升"
+          },
+          {
+            "name": "薑",
+            "amount": 5,
+            "unit": "片"
+          },
+          {
+            "name": "紅棗",
+            "amount": 6,
+            "unit": "顆"
+          },
+          {
+            "name": "枸杞",
+            "amount": 1,
+            "unit": "大匙"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "雞肉汆燙 1～2 分鐘後沖洗；藥材快速沖洗，紅棗劃一刀。"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "內鍋放入雞肉、藥材、薑片、紅棗、米酒與水。",
+          "外鍋加 2 杯水，煮到開關跳起再悶 10 分鐘。",
+          "最後幾分鐘加入枸杞。不必加鹽——藥材與酒香就很夠味。和麻油雞一樣酒精保留多，小孩與要開車的人不宜。"
+        ]
+      }
+    ]
+  }
+}

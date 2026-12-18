@@ -1,0 +1,141 @@
+{
+  "chefInitial": "C",
+  "servings": 4,
+  "main": [
+    "CHICKEN_DRUMSTICK",
+    "DRIED_SHIITAKE"
+  ],
+  "uses": [
+    "CHICKEN_DRUMSTICK",
+    "DRIED_SHIITAKE",
+    "GINGER",
+    "RICE_WINE",
+    "SALT"
+  ],
+  "category": "SOUP",
+  "cookware": "STEAMER",
+  "en": {
+    "name": "Shiitake Chicken Soup (香菇雞湯)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "Chicken drumsticks, chopped",
+            "amount": 600,
+            "unit": "g"
+          },
+          {
+            "name": "Dried shiitake",
+            "amount": 8,
+            "unit": "pcs"
+          },
+          {
+            "name": "Ginger",
+            "amount": 5,
+            "unit": "slices"
+          },
+          {
+            "name": "Water (including the mushroom soaking water)",
+            "amount": 1000,
+            "unit": "ml"
+          },
+          {
+            "name": "Goji berries (optional)",
+            "text": "a small handful"
+          }
+        ]
+      }
+    ],
+    "sauce": [
+      {
+        "name": "Rice wine",
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Salt",
+        "text": "to taste"
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Soak the dried shiitake in cold water until soft (2–4 hours, or overnight in the fridge); keep the clear soaking water.",
+          "Blanch the chicken: drop into boiling water for 1–2 minutes (or pour a kettle of boiling water over it), then rinse off the scum."
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "Put the chicken, shiitake, ginger, rice wine and water into the inner pot.",
+          "Add 2 cups of water to the outer pot and cook until the switch pops up; leave the lid on for 10 minutes. For fall-apart meat, add 1 more cup to the outer pot and cook again.",
+          "Add the goji berries for the last 10 minutes of resting, then season with salt just before serving."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "香菇雞湯",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "棒棒腿（剁塊）",
+            "amount": 600,
+            "unit": "克"
+          },
+          {
+            "name": "乾香菇",
+            "amount": 8,
+            "unit": "朵"
+          },
+          {
+            "name": "薑",
+            "amount": 5,
+            "unit": "片"
+          },
+          {
+            "name": "水（含泡香菇水）",
+            "amount": 1000,
+            "unit": "毫升"
+          },
+          {
+            "name": "枸杞（可省略）",
+            "text": "一小把"
+          }
+        ]
+      }
+    ],
+    "sauce": [
+      {
+        "name": "米酒",
+        "amount": 1,
+        "unit": "大匙"
+      },
+      {
+        "name": "鹽",
+        "text": "適量"
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "乾香菇用冷水泡軟（2～4 小時，或冷藏泡隔夜），泡香菇水取上層清液留用。",
+          "雞肉汆燙：放入滾水 1～2 分鐘（或用熱水壺的滾水直接沖淋），再沖掉浮沫。"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "內鍋放入雞肉、香菇、薑片、米酒與水。",
+          "外鍋加 2 杯水，煮到開關跳起再悶 10 分鐘；想要肉更軟爛，外鍋再加 1 杯水煮第二輪。",
+          "最後悶的 10 分鐘放入枸杞，起鍋前再加鹽調味。"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "chefInitial": "C",
+  "servings": 3,
+  "main": [
+    "TOFU",
+    "GROUND_PORK"
+  ],
+  "uses": [
+    "TOFU",
+    "GROUND_PORK",
+    "DOUBANJIANG",
+    "GARLIC",
+    "SCALLIONS",
+    "SOY_SAUCE",
+    "STARCH",
+    "SUGAR"
+  ],
+  "category": "SIDE",
+  "cookware": "STEAMER",
+  "en": {
+    "name": "Steamed Tofu with Spicy Minced Pork (豆瓣肉末蒸豆腐)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "Tofu (soft or medium)",
+            "amount": 1,
+            "unit": "box"
+          },
+          {
+            "name": "Ground pork",
+            "amount": 150,
+            "unit": "g"
+          },
+          {
+            "name": "Garlic",
+            "amount": 2,
+            "unit": "cloves"
+          },
+          {
+            "name": "Scallion",
+            "amount": 1,
+            "unit": "stalk"
+          }
+        ]
+      }
+    ],
+    "sauce": [
+      {
+        "name": "Chili bean paste (豆瓣醬)",
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Soy sauce",
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Sugar",
+        "amount": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Potato starch",
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Water",
+        "amount": 2,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Drain the tofu, cut into thick slices and lay them on a deep plate.",
+          "Mince the garlic and mix it with the pork and all the sauce ingredients until evenly combined."
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "Spread the pork mixture over the tofu.",
+          "Add 1 cup of water to the outer pot and steam until the switch pops up.",
+          "Sprinkle with chopped scallion; spoon the juices over rice."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "豆瓣肉末蒸豆腐",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "豆腐（嫩或中華豆腐）",
+            "amount": 1,
+            "unit": "盒"
+          },
+          {
+            "name": "豬絞肉",
+            "amount": 150,
+            "unit": "克"
+          },
+          {
+            "name": "蒜頭",
+            "amount": 2,
+            "unit": "瓣"
+          },
+          {
+            "name": "蔥",
+            "amount": 1,
+            "unit": "支"
+          }
+        ]
+      }
+    ],
+    "sauce": [
+      {
+        "name": "豆瓣醬",
+        "amount": 1,
+        "unit": "大匙"
+      },
+      {
+        "name": "醬油",
+        "amount": 1,
+        "unit": "大匙"
+      },
+      {
+        "name": "砂糖",
+        "amount": 0.5,
+        "unit": "茶匙"
+      },
+      {
+        "name": "太白粉",
+        "amount": 1,
+        "unit": "茶匙"
+      },
+      {
+        "name": "水",
+        "amount": 2,
+        "unit": "大匙"
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "豆腐瀝水，切厚片排在深盤中。",
+          "蒜頭切末，與絞肉及所有醬汁材料拌勻。"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "把肉末均勻鋪在豆腐上。",
+          "外鍋加 1 杯水，蒸到開關跳起。",
+          "撒上蔥花；湯汁拌飯超下飯。"
+        ]
+      }
+    ]
+  }
+}

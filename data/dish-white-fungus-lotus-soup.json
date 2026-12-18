@@ -1,0 +1,131 @@
+{
+  "chefInitial": "C",
+  "servings": 4,
+  "main": [
+    "WHITE_FUNGUS",
+    "LOTUS_SEEDS"
+  ],
+  "uses": [
+    "WHITE_FUNGUS",
+    "LOTUS_SEEDS",
+    "RED_DATES",
+    "GOJI",
+    "SUGAR"
+  ],
+  "category": "DESSERT",
+  "cookware": "STEAMER",
+  "en": {
+    "name": "White Fungus & Lotus Seed Soup (銀耳蓮子湯)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "Dried white fungus",
+            "amount": 15,
+            "unit": "g"
+          },
+          {
+            "name": "Dried lotus seeds",
+            "amount": 50,
+            "unit": "g"
+          },
+          {
+            "name": "Red dates",
+            "amount": 6,
+            "unit": "pcs"
+          },
+          {
+            "name": "Goji berries",
+            "amount": 1,
+            "unit": "tbsp"
+          },
+          {
+            "name": "Rock sugar",
+            "amount": 50,
+            "unit": "g"
+          },
+          {
+            "name": "Water",
+            "amount": 1200,
+            "unit": "ml"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Soak the white fungus 1–2 hours until fully expanded; cut off the hard yellow base and tear into very small pieces.",
+          "Rinse the lotus seeds (remove any green cores); slit the red dates."
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "Put the fungus, lotus seeds, red dates and water into the inner pot.",
+          "Add 2 cups of water to the outer pot and cook until the switch pops up; add 2 more cups and cook a second round — the longer it cooks, the silkier and more gelatinous it gets.",
+          "Stir in the rock sugar and goji berries and rest 10 minutes. Serve warm, or chilled in summer."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "銀耳蓮子湯",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "乾白木耳",
+            "amount": 15,
+            "unit": "克"
+          },
+          {
+            "name": "乾蓮子",
+            "amount": 50,
+            "unit": "克"
+          },
+          {
+            "name": "紅棗",
+            "amount": 6,
+            "unit": "顆"
+          },
+          {
+            "name": "枸杞",
+            "amount": 1,
+            "unit": "大匙"
+          },
+          {
+            "name": "冰糖",
+            "amount": 50,
+            "unit": "克"
+          },
+          {
+            "name": "水",
+            "amount": 1200,
+            "unit": "毫升"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "白木耳泡水 1～2 小時至完全展開，剪掉黃色硬蒂，撕成很小朵。",
+          "蓮子沖洗（有蓮心要挑掉）；紅棗劃一刀。"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "內鍋放入白木耳、蓮子、紅棗與水。",
+          "外鍋加 2 杯水煮到開關跳起；外鍋再加 2 杯水煮第二輪——煮越久越滑、越出膠。",
+          "加入冰糖與枸杞拌勻，悶 10 分鐘。冬天熱喝，夏天冰涼也好喝。"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "chefInitial": "C",
+  "servings": 4,
+  "main": [
+    "GLUTINOUS_RICE"
+  ],
+  "uses": [
+    "GLUTINOUS_RICE",
+    "PORK_BELLY",
+    "DRIED_SHIITAKE",
+    "DRIED_SHRIMP",
+    "SHALLOT",
+    "SESAME_OIL",
+    "SOY_SAUCE",
+    "RICE_WINE",
+    "WHITE_PEPPER",
+    "SUGAR"
+  ],
+  "category": "STAPLE",
+  "cookware": "STEAMER",
+  "en": {
+    "name": "Rice-Cooker Sticky Rice (油飯)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "Long-grain glutinous rice",
+            "amount": 3,
+            "unit": "rice cups",
+            "alt": {
+              "amount": 540,
+              "unit": "ml"
+            }
+          },
+          {
+            "name": "Pork belly",
+            "amount": 150,
+            "unit": "g"
+          },
+          {
+            "name": "Dried shiitake",
+            "amount": 5,
+            "unit": "pcs"
+          },
+          {
+            "name": "Dried shrimp",
+            "amount": 15,
+            "unit": "g"
+          },
+          {
+            "name": "Fried shallots",
+            "amount": 3,
+            "unit": "tbsp"
+          },
+          {
+            "name": "Dark sesame oil (黑麻油)",
+            "amount": 2,
+            "unit": "tbsp"
+          },
+          {
+            "name": "Mushroom soaking water (top up with water)",
+            "amount": 2.1,
+            "unit": "rice cups",
+            "alt": {
+              "amount": 380,
+              "unit": "ml"
+            }
+          }
+        ]
+      }
+    ],
+    "sauce": [
+      {
+        "name": "Soy sauce",
+        "amount": 3,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Rice wine",
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Sugar",
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "White pepper",
+        "amount": 0.5,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Rinse the glutinous rice and soak at least 4 hours (or overnight), then drain well.",
+          "Soak the shiitake until soft and slice (keep the water); rinse and soak the dried shrimp; cut the pork belly into strips."
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "In a pan, heat the sesame oil over low heat (it turns bitter if too hot) and fry the shiitake and dried shrimp until fragrant; add the pork and stir-fry until it changes colour.",
+          "Add the soy sauce, rice wine, sugar, white pepper and the mushroom water and bring to a boil.",
+          "Put the drained rice in the inner pot, pour in the pork and liquid and stir. Use only about 0.7 cup of liquid per cup of soaked rice so it stays chewy.",
+          "Add 1.5 cups of water to the outer pot and cook until the switch pops up; stir in the fried shallots, fluffing the rice from the bottom, and rest 15 minutes."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "電鍋油飯",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "長糯米",
+            "amount": 3,
+            "unit": "米杯",
+            "alt": {
+              "amount": 540,
+              "unit": "毫升"
+            }
+          },
+          {
+            "name": "五花肉",
+            "amount": 150,
+            "unit": "克"
+          },
+          {
+            "name": "乾香菇",
+            "amount": 5,
+            "unit": "朵"
+          },
+          {
+            "name": "蝦米",
+            "amount": 15,
+            "unit": "克"
+          },
+          {
+            "name": "油蔥酥",
+            "amount": 3,
+            "unit": "大匙"
+          },
+          {
+            "name": "黑麻油",
+            "amount": 2,
+            "unit": "大匙"
+          },
+          {
+            "name": "泡香菇水（不足補清水）",
+            "amount": 2.1,
+            "unit": "米杯",
+            "alt": {
+              "amount": 380,
+              "unit": "毫升"
+            }
+          }
+        ]
+      }
+    ],
+    "sauce": [
+      {
+        "name": "醬油",
+        "amount": 3,
+        "unit": "大匙"
+      },
+      {
+        "name": "米酒",
+        "amount": 1,
+        "unit": "大匙"
+      },
+      {
+        "name": "砂糖",
+        "amount": 1,
+        "unit": "茶匙"
+      },
+      {
+        "name": "白胡椒粉",
+        "amount": 0.5,
+        "unit": "茶匙"
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "長糯米洗淨，泡水至少 4 小時（或隔夜），瀝乾。",
+          "香菇泡軟切絲（泡香菇水留用）；蝦米沖洗泡軟；五花肉切條。"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "鍋中倒入黑麻油小火加熱（太熱會苦），炒香香菇與蝦米，再下五花肉炒到變色。",
+          "加入醬油、米酒、砂糖、白胡椒粉與泡香菇水煮滾。",
+          "瀝乾的糯米放入內鍋，倒入炒料與湯汁拌勻。泡過的糯米每杯只配約 0.7 杯液體，口感才會 Q。",
+          "外鍋加 1.5 杯水，煮到開關跳起，拌入油蔥酥、由下往上翻鬆，再悶 15 分鐘。"
+        ]
+      }
+    ]
+  }
+}

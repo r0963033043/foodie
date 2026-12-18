@@ -1,0 +1,157 @@
+{
+  "chefInitial": "C",
+  "servings": 3,
+  "main": [
+    "PORK_SHOULDER",
+    "POTATOES"
+  ],
+  "uses": [
+    "PORK_SHOULDER",
+    "POTATOES",
+    "CARROT",
+    "ONIONS",
+    "SOY_SAUCE",
+    "RICE_WINE",
+    "SUGAR"
+  ],
+  "category": "MEAT",
+  "cookware": "STEAMER",
+  "en": {
+    "name": "Rice-Cooker Pork & Potato Stew (馬鈴薯燉肉)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "Pork shoulder slices (梅花肉片)",
+            "amount": 200,
+            "unit": "g"
+          },
+          {
+            "name": "Potatoes",
+            "amount": 2,
+            "unit": "pcs"
+          },
+          {
+            "name": "Carrot",
+            "amount": 1,
+            "unit": "pcs"
+          },
+          {
+            "name": "Onion",
+            "amount": 1,
+            "unit": "pcs"
+          },
+          {
+            "name": "Water",
+            "amount": 300,
+            "unit": "ml"
+          }
+        ]
+      }
+    ],
+    "sauce": [
+      {
+        "name": "Soy sauce",
+        "amount": 3,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Rice wine (or mirin)",
+        "amount": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Sugar",
+        "amount": 1.5,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Peel and cut the potatoes and carrot into chunks; trim the sharp edges of the potato so they don't break up. Cut the onion into wedges.",
+          "Mix the soy sauce, rice wine, sugar and water."
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "Layer the onion on the bottom of the inner pot, then the potatoes and carrot, and spread the pork slices on top; pour in the sauce mixture.",
+          "Add 1.5 cups of water to the outer pot and cook until the switch pops up.",
+          "Gently turn everything over, add 0.5 cup of water to the outer pot and cook again; rest 10 minutes so the potatoes soak up the sauce."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "電鍋馬鈴薯燉肉",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "梅花肉片",
+            "amount": 200,
+            "unit": "克"
+          },
+          {
+            "name": "馬鈴薯",
+            "amount": 2,
+            "unit": "顆"
+          },
+          {
+            "name": "紅蘿蔔",
+            "amount": 1,
+            "unit": "條"
+          },
+          {
+            "name": "洋蔥",
+            "amount": 1,
+            "unit": "顆"
+          },
+          {
+            "name": "水",
+            "amount": 300,
+            "unit": "毫升"
+          }
+        ]
+      }
+    ],
+    "sauce": [
+      {
+        "name": "醬油",
+        "amount": 3,
+        "unit": "大匙"
+      },
+      {
+        "name": "米酒（或味醂）",
+        "amount": 2,
+        "unit": "大匙"
+      },
+      {
+        "name": "砂糖",
+        "amount": 1.5,
+        "unit": "大匙"
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "馬鈴薯、紅蘿蔔去皮切塊，馬鈴薯稜角削圓以免煮散；洋蔥切瓣。",
+          "醬油、米酒、砂糖與水調勻。"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "內鍋底部鋪洋蔥，再放馬鈴薯和紅蘿蔔，最上面鋪肉片，倒入調好的醬汁。",
+          "外鍋加 1.5 杯水，煮到開關跳起。",
+          "輕輕上下翻拌，外鍋再加 0.5 杯水煮第二輪；悶 10 分鐘讓馬鈴薯吸飽醬汁。"
+        ]
+      }
+    ]
+  }
+}

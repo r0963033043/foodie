@@ -1,0 +1,194 @@
+{
+  "chefInitial": "C",
+  "servings": 3,
+  "main": [
+    "RICE",
+    "CABBAGE"
+  ],
+  "uses": [
+    "RICE",
+    "CABBAGE",
+    "PORK_BELLY",
+    "DRIED_SHIITAKE",
+    "CARROT",
+    "SHALLOT",
+    "SOY_SAUCE",
+    "WHITE_PEPPER"
+  ],
+  "category": "STAPLE",
+  "cookware": "STEAMER",
+  "en": {
+    "name": "Rice-Cooker Cabbage Rice (高麗菜飯)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "Rice",
+            "amount": 2,
+            "unit": "rice cups",
+            "alt": {
+              "amount": 360,
+              "unit": "ml"
+            }
+          },
+          {
+            "name": "Water (incl. mushroom soaking water)",
+            "amount": 1.6,
+            "unit": "rice cups",
+            "alt": {
+              "amount": 290,
+              "unit": "ml"
+            }
+          },
+          {
+            "name": "Cabbage",
+            "amount": 300,
+            "unit": "g"
+          },
+          {
+            "name": "Pork belly",
+            "amount": 100,
+            "unit": "g"
+          },
+          {
+            "name": "Dried shiitake",
+            "amount": 4,
+            "unit": "pcs"
+          },
+          {
+            "name": "Carrot",
+            "amount": 50,
+            "unit": "g"
+          },
+          {
+            "name": "Fried shallots",
+            "amount": 1,
+            "unit": "tbsp"
+          }
+        ]
+      }
+    ],
+    "sauce": [
+      {
+        "name": "Soy sauce",
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Salt",
+        "amount": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "White pepper",
+        "amount": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Soak the shiitake until soft and slice; keep the soaking water. Cut the pork belly into thin strips, the carrot into matchsticks and the cabbage into bite-sized pieces.",
+          "Rinse the rice and drain. Use less water than usual (1 : 0.8) — the cabbage releases its own juices."
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "Put the rice, water, soy sauce, salt and white pepper into the inner pot and stir; layer the shiitake, pork, carrot and finally the cabbage on top — don't stir again.",
+          "Add 1 cup of water to the outer pot and cook until the switch pops up.",
+          "Add the fried shallots, mix everything well, and rest with the lid on for 10–15 minutes before serving."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "電鍋高麗菜飯",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "白米",
+            "amount": 2,
+            "unit": "米杯",
+            "alt": {
+              "amount": 360,
+              "unit": "毫升"
+            }
+          },
+          {
+            "name": "水（含泡香菇水）",
+            "amount": 1.6,
+            "unit": "米杯",
+            "alt": {
+              "amount": 290,
+              "unit": "毫升"
+            }
+          },
+          {
+            "name": "高麗菜",
+            "amount": 300,
+            "unit": "克"
+          },
+          {
+            "name": "五花肉",
+            "amount": 100,
+            "unit": "克"
+          },
+          {
+            "name": "乾香菇",
+            "amount": 4,
+            "unit": "朵"
+          },
+          {
+            "name": "紅蘿蔔",
+            "amount": 50,
+            "unit": "克"
+          },
+          {
+            "name": "油蔥酥",
+            "amount": 1,
+            "unit": "大匙"
+          }
+        ]
+      }
+    ],
+    "sauce": [
+      {
+        "name": "醬油",
+        "amount": 1,
+        "unit": "大匙"
+      },
+      {
+        "name": "鹽",
+        "amount": 0.5,
+        "unit": "茶匙"
+      },
+      {
+        "name": "白胡椒粉",
+        "amount": 0.25,
+        "unit": "茶匙"
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "乾香菇泡軟切絲，泡香菇水留用；五花肉切細條，紅蘿蔔切絲，高麗菜切適口大小。",
+          "白米洗淨瀝乾。水量比平常少（米：水 = 1：0.8）——高麗菜會出水。"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "內鍋放入米、水、醬油、鹽、白胡椒粉拌勻，再依序鋪上香菇、五花肉、紅蘿蔔，最上層放高麗菜，不要再攪拌。",
+          "外鍋加 1 杯水，煮到開關跳起。",
+          "加入油蔥酥，整鍋翻拌均勻，蓋上鍋蓋再悶 10～15 分鐘即可。"
+        ]
+      }
+    ]
+  }
+}

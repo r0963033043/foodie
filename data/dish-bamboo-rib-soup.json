@@ -1,0 +1,118 @@
+{
+  "chefInitial": "C",
+  "servings": 4,
+  "main": [
+    "PORK_RIBS",
+    "BAMBOO_SHOOT"
+  ],
+  "uses": [
+    "PORK_RIBS",
+    "BAMBOO_SHOOT",
+    "GINGER",
+    "SALT"
+  ],
+  "category": "SOUP",
+  "cookware": "STEAMER",
+  "en": {
+    "name": "Bamboo Shoot & Pork Rib Soup (竹筍排骨湯)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "Pork ribs",
+            "amount": 500,
+            "unit": "g"
+          },
+          {
+            "name": "Green bamboo shoots",
+            "amount": 2,
+            "unit": "pcs"
+          },
+          {
+            "name": "Ginger",
+            "amount": 3,
+            "unit": "slices"
+          },
+          {
+            "name": "Water",
+            "amount": 1200,
+            "unit": "ml"
+          },
+          {
+            "name": "Salt",
+            "text": "to taste"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Blanch the ribs in boiling water for 2 minutes and rinse off the scum.",
+          "Peel the bamboo shoots, trim off the tough base and cut into chunks. If they taste bitter, simmer them first in rice-washing water."
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "Put the ribs, bamboo shoots, ginger and water into the inner pot.",
+          "Add 2 cups of water to the outer pot and cook until the switch pops up; rest 15 minutes. For softer ribs, add 1 more cup and cook again.",
+          "Season with salt just before serving."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "竹筍排骨湯",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "排骨",
+            "amount": 500,
+            "unit": "克"
+          },
+          {
+            "name": "綠竹筍",
+            "amount": 2,
+            "unit": "支"
+          },
+          {
+            "name": "薑",
+            "amount": 3,
+            "unit": "片"
+          },
+          {
+            "name": "水",
+            "amount": 1200,
+            "unit": "毫升"
+          },
+          {
+            "name": "鹽",
+            "text": "適量"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "排骨放入滾水汆燙 2 分鐘，沖掉浮沫。",
+          "竹筍剝殼、切掉粗老的底部，切滾刀塊；若有苦味，先用洗米水煮過。"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "內鍋放入排骨、竹筍、薑片與水。",
+          "外鍋加 2 杯水，煮到開關跳起再悶 15 分鐘；想要排骨更軟，外鍋再加 1 杯水煮第二輪。",
+          "起鍋前加鹽調味。"
+        ]
+      }
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "chefInitial": "C",
   "servings": 3,
-  "main": ["TOFU"],
-  "uses": ["TOFU", "EGGS", "SOY_SAUCE", "SCALLIONS", "COOKING_OIL"],
+  "main": ["EGG_TOFU"],
+  "uses": ["EGG_TOFU", "CANNED_TUNA", "EGGS", "SOY_PASTE", "SESAME_OIL", "SCALLIONS", "COOKING_OIL"],
   "category": "SIDE",
   "cookware": "STEAMER",
   "en": {

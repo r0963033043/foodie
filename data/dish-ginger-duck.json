@@ -1,0 +1,163 @@
+{
+  "chefInitial": "C",
+  "servings": 4,
+  "main": [
+    "DUCK"
+  ],
+  "uses": [
+    "DUCK",
+    "GINGER",
+    "SESAME_OIL",
+    "RICE_WINE",
+    "HERBAL_PACK",
+    "CABBAGE",
+    "SUGAR"
+  ],
+  "category": [
+    "TONIC",
+    "SOUP"
+  ],
+  "cookware": "STEAMER",
+  "en": {
+    "name": "Ginger Duck (薑母鴨)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "Duck, chopped",
+            "amount": 1000,
+            "unit": "g"
+          },
+          {
+            "name": "Mature ginger (老薑), sliced with skin",
+            "amount": 150,
+            "unit": "g"
+          },
+          {
+            "name": "Dark sesame oil (黑麻油)",
+            "amount": 4,
+            "unit": "tbsp"
+          },
+          {
+            "name": "Ginger-duck herbal pack (薑母鴨藥包)",
+            "amount": 1,
+            "unit": "pack"
+          },
+          {
+            "name": "Rice wine",
+            "amount": 600,
+            "unit": "ml"
+          },
+          {
+            "name": "Water",
+            "amount": 600,
+            "unit": "ml"
+          },
+          {
+            "name": "Rock sugar",
+            "amount": 1,
+            "unit": "tbsp"
+          }
+        ]
+      },
+      {
+        "group": "Add-ins (optional)",
+        "items": [
+          {
+            "name": "Cabbage, tofu, mushrooms, mee sua (麵線)",
+            "text": "to taste"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Blanch the duck in boiling water for 2 minutes and rinse; pat dry. Rinse the herbal pack quickly."
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "In a pan, fry the ginger in sesame oil over low heat until dry and curled (about 10 minutes); add the duck and stir-fry until fragrant and lightly browned.",
+          "Transfer to the inner pot with the herbs, rice wine, water and rock sugar.",
+          "Add 3 cups of water to the outer pot and cook until the switch pops up; rest 20 minutes. For more tender duck, add 1 more cup and cook again.",
+          "Cook the cabbage and other add-ins in the broth (in a pot or a final short round in the rice cooker) and serve hot."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "薑母鴨",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "鴨肉（剁塊）",
+            "amount": 1000,
+            "unit": "克"
+          },
+          {
+            "name": "老薑（帶皮切片）",
+            "amount": 150,
+            "unit": "克"
+          },
+          {
+            "name": "黑麻油",
+            "amount": 4,
+            "unit": "大匙"
+          },
+          {
+            "name": "薑母鴨藥包",
+            "amount": 1,
+            "unit": "包"
+          },
+          {
+            "name": "米酒",
+            "amount": 600,
+            "unit": "毫升"
+          },
+          {
+            "name": "水",
+            "amount": 600,
+            "unit": "毫升"
+          },
+          {
+            "name": "冰糖",
+            "amount": 1,
+            "unit": "大匙"
+          }
+        ]
+      },
+      {
+        "group": "配料（可省略）",
+        "items": [
+          {
+            "name": "高麗菜、豆腐、菇類、麵線",
+            "text": "適量"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "鴨肉放入滾水汆燙 2 分鐘後沖洗、擦乾；藥包快速沖洗。"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "炒鍋中用黑麻油小火煸老薑至乾香捲曲（約 10 分鐘），再下鴨肉拌炒到香氣出來、表面微焦。",
+          "移到內鍋，加入藥包、米酒、水與冰糖。",
+          "外鍋加 3 杯水，煮到開關跳起再悶 20 分鐘；想要鴨肉更軟，外鍋再加 1 杯水煮第二輪。",
+          "湯底拿來煮高麗菜等配料（用湯鍋，或電鍋再短煮一輪），趁熱享用。"
+        ]
+      }
+    ]
+  }
+}

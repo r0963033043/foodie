@@ -2,7 +2,7 @@
   "chefInitial": "C",
   "servings": 2,
   "main": ["EGGS"],
-  "uses": ["EGGS", "SHIITAKE", "SCALLIONS", "SOY_SAUCE"],
+  "uses": ["EGGS", "SHRIMP", "SHIITAKE", "SCALLIONS", "SOY_SAUCE", "MIRIN", "SESAME_OIL"],
   "category": "SIDE",
   "cookware": "STEAMER",
   "en": {

@@ -1,0 +1,74 @@
+{
+  "chefInitial": "C",
+  "servings": 2,
+  "main": [
+    "SWEET_POTATOES"
+  ],
+  "uses": [
+    "SWEET_POTATOES"
+  ],
+  "category": "STAPLE",
+  "cookware": "STEAMER",
+  "en": {
+    "name": "Steamed Sweet Potatoes (電鍋地瓜)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "Sweet potatoes (about 200 g each)",
+            "amount": 3,
+            "unit": "pcs"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Scrub the sweet potatoes clean with a brush; leave the skin on. Cut very large ones in half so they cook evenly."
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "Put them on the steaming rack (or straight into the inner pot).",
+          "Add 2 cups of water to the outer pot and cook until the switch pops up; leave the lid on for 15 minutes. A chopstick should slide through easily — if not, add 0.5 cup of water and cook again.",
+          "For 冰心地瓜 (chilled sweet potato), let them cool, then refrigerate overnight — sweeter, denser and higher in resistant starch."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "電鍋蒸地瓜",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "地瓜（每條約 200 克）",
+            "amount": 3,
+            "unit": "條"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "地瓜用刷子刷洗乾淨，連皮蒸；太大條的對切，受熱較均勻。"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "地瓜放在蒸架上（或直接放內鍋）。",
+          "外鍋加 2 杯水，煮到開關跳起再悶 15 分鐘；筷子能輕鬆插入即熟，不夠軟就外鍋再加半杯水續蒸。",
+          "想吃冰心地瓜：放涼後冷藏一晚，口感更綿密香甜，抗性澱粉也更多。"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "chefInitial": "C",
+  "servings": 4,
+  "main": [
+    "PORK_BELLY"
+  ],
+  "uses": [
+    "PORK_BELLY",
+    "EGGS",
+    "SHALLOT",
+    "GARLIC",
+    "SOY_SAUCE",
+    "RICE_WINE",
+    "SUGAR",
+    "WHITE_PEPPER"
+  ],
+  "category": "MEAT",
+  "cookware": "STEAMER",
+  "en": {
+    "name": "Rice-Cooker Braised Pork (滷肉)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "Pork belly",
+            "amount": 600,
+            "unit": "g"
+          },
+          {
+            "name": "Hard-boiled eggs (peeled)",
+            "amount": 4,
+            "unit": "pcs"
+          },
+          {
+            "name": "Fried shallots",
+            "amount": 30,
+            "unit": "g"
+          },
+          {
+            "name": "Garlic",
+            "amount": 4,
+            "unit": "cloves"
+          },
+          {
+            "name": "Water",
+            "amount": 400,
+            "unit": "ml"
+          }
+        ]
+      }
+    ],
+    "sauce": [
+      {
+        "name": "Soy sauce",
+        "amount": 100,
+        "unit": "ml"
+      },
+      {
+        "name": "Rice wine",
+        "amount": 50,
+        "unit": "ml"
+      },
+      {
+        "name": "Rock sugar (or sugar)",
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "White pepper",
+        "amount": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Five-spice powder",
+        "amount": 0.25,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Cut the pork belly into 1 cm strips or small cubes; smash and peel the garlic.",
+          "Optional, for more aroma: brown the pork in a dry pan until the fat renders and the edges turn golden."
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "Put the pork, garlic, fried shallots, eggs, all the seasonings and the water into the inner pot and stir; the liquid should just cover the meat.",
+          "Add 2 cups of water to the outer pot, cover and cook until the switch pops up; leave the lid on for 10 minutes.",
+          "Stir, add 1 more cup of water to the outer pot and cook a second round — the pork turns soft and glossy.",
+          "Skim off excess fat and spoon the pork and sauce over rice, with an egg on the side. It tastes even better the next day."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "電鍋滷肉",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "五花肉",
+            "amount": 600,
+            "unit": "克"
+          },
+          {
+            "name": "水煮蛋（去殼）",
+            "amount": 4,
+            "unit": "顆"
+          },
+          {
+            "name": "油蔥酥",
+            "amount": 30,
+            "unit": "克"
+          },
+          {
+            "name": "蒜頭",
+            "amount": 4,
+            "unit": "瓣"
+          },
+          {
+            "name": "水",
+            "amount": 400,
+            "unit": "毫升"
+          }
+        ]
+      }
+    ],
+    "sauce": [
+      {
+        "name": "醬油",
+        "amount": 100,
+        "unit": "毫升"
+      },
+      {
+        "name": "米酒",
+        "amount": 50,
+        "unit": "毫升"
+      },
+      {
+        "name": "冰糖（或砂糖）",
+        "amount": 1,
+        "unit": "大匙"
+      },
+      {
+        "name": "白胡椒粉",
+        "amount": 0.5,
+        "unit": "茶匙"
+      },
+      {
+        "name": "五香粉",
+        "amount": 0.25,
+        "unit": "茶匙"
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "五花肉切 1 公分寬條或小丁；蒜頭拍扁去皮。",
+          "想要更香可先用乾鍋把五花肉煸到出油、邊緣微焦（可省略）。"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "內鍋放入五花肉、蒜頭、油蔥酥、水煮蛋、所有調味料與水拌勻，液體約剛好淹過肉。",
+          "外鍋加 2 杯水，蓋上鍋蓋蒸到開關跳起，再悶 10 分鐘。",
+          "拌一拌，外鍋再加 1 杯水煮第二輪——肉會更軟、更油亮。",
+          "撈掉多餘浮油，連同滷汁淋在白飯上，配一顆滷蛋。放到隔天更入味。"
+        ]
+      }
+    ]
+  }
+}

@@ -2,7 +2,7 @@
   "chefInitial": "C",
   "servings": 3,
   "main": [],
-  "uses": ["ONIONS", "GARLIC", "SCALLIONS", "SOY_SAUCE"],
+  "uses": ["ENOKI", "ONIONS", "GARLIC", "SCALLIONS", "SOY_SAUCE", "BLACK_VINEGAR", "SESAME_OIL", "SUGAR"],
   "category": ["VEG", "SIDE"],
   "cookware": "STEAMER",
   "en": {

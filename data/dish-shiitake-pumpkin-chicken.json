@@ -2,7 +2,7 @@
   "chefInitial": "C",
   "servings": 3,
   "main": ["CHICKEN"],
-  "uses": ["CHICKEN", "SHIITAKE", "SOY_SAUCE"],
+  "uses": ["CHICKEN", "DRIED_SHIITAKE", "PUMPKIN", "GINGER", "CELERY", "SOY_PASTE", "SOY_SAUCE", "BLACK_VINEGAR", "WHITE_PEPPER", "RICE_WINE", "STARCH"],
   "category": "MEAT",
   "cookware": "STEAMER",
   "en": {

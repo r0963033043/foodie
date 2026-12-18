@@ -1,8 +1,8 @@
 {
   "chefInitial": "C",
   "servings": 4,
-  "main": ["EGGS", "TOFU", "SOY_SAUCE"],
-  "uses": ["EGGS", "TOFU", "DAIKON", "CARROT", "SHIITAKE", "GARLIC", "SOY_SAUCE", "SCALLIONS"],
+  "main": ["EGGS", "DRIED_TOFU", "SOY_SAUCE"],
+  "uses": ["EGGS", "DRIED_TOFU", "DAIKON", "CARROT", "DRIED_SHIITAKE", "GARLIC", "SOY_SAUCE", "RICE_WINE", "SUGAR", "SCALLIONS"],
   "category": "SIDE",
   "cookware": ["STOVE", "STEAMER"],
   "en": {

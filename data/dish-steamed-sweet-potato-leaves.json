@@ -2,7 +2,7 @@
   "chefInitial": "C",
   "servings": 2,
   "main": ["LEAFY_GREENS"],
-  "uses": ["LEAFY_GREENS", "GARLIC", "SOY_SAUCE"],
+  "uses": ["LEAFY_GREENS", "GARLIC", "SOY_PASTE", "COOKING_OIL"],
   "category": "VEG",
   "cookware": "STEAMER",
   "en": {

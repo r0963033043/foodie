@@ -1,0 +1,125 @@
+{
+  "chefInitial": "C",
+  "servings": 4,
+  "main": [
+    "PURPLE_RICE",
+    "RED_BEANS"
+  ],
+  "uses": [
+    "PURPLE_RICE",
+    "RED_BEANS",
+    "BROWN_SUGAR",
+    "COCONUT_MILK",
+    "DRIED_LONGAN"
+  ],
+  "category": "DESSERT",
+  "cookware": "STEAMER",
+  "en": {
+    "name": "Purple Rice & Red Bean Porridge (紫米紅豆粥)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "Purple glutinous rice",
+            "amount": 100,
+            "unit": "g"
+          },
+          {
+            "name": "Red beans",
+            "amount": 50,
+            "unit": "g"
+          },
+          {
+            "name": "Water",
+            "amount": 1200,
+            "unit": "ml"
+          },
+          {
+            "name": "Brown sugar (or sugar)",
+            "amount": 60,
+            "unit": "g"
+          },
+          {
+            "name": "Dried longan",
+            "text": "a small handful (optional)"
+          },
+          {
+            "name": "Coconut milk",
+            "text": "to drizzle (optional)"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Rinse the purple rice and red beans together and soak at least 4 hours (or overnight in the fridge)."
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "Put the rice, beans, soaking water topped up to 1200 ml, and the longan into the inner pot.",
+          "Add 2 cups of water to the outer pot and cook until the switch pops up; add 2 more cups and cook a second round, then rest 20 minutes.",
+          "Stir in the sugar once the beans are soft. Serve warm with a drizzle of coconut milk."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "紫米紅豆粥",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "紫米",
+            "amount": 100,
+            "unit": "克"
+          },
+          {
+            "name": "紅豆",
+            "amount": 50,
+            "unit": "克"
+          },
+          {
+            "name": "水",
+            "amount": 1200,
+            "unit": "毫升"
+          },
+          {
+            "name": "黑糖（或砂糖）",
+            "amount": 60,
+            "unit": "克"
+          },
+          {
+            "name": "桂圓肉",
+            "text": "一小把（可省略）"
+          },
+          {
+            "name": "椰奶",
+            "text": "適量淋上（可省略）"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "紫米與紅豆一起洗淨，泡水至少 4 小時（或冷藏泡隔夜）。"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "連同浸泡水一起倒入內鍋，補水到 1200 毫升，加入桂圓。",
+          "外鍋加 2 杯水，煮到開關跳起；外鍋再加 2 杯水煮第二輪，再悶 20 分鐘。",
+          "紅豆軟了再加糖拌勻。趁熱淋上椰奶享用。"
+        ]
+      }
+    ]
+  }
+}

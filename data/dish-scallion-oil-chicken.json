@@ -1,0 +1,163 @@
+{
+  "chefInitial": "C",
+  "servings": 3,
+  "main": [
+    "CHICKEN_THIGH"
+  ],
+  "uses": [
+    "CHICKEN_THIGH",
+    "SCALLIONS",
+    "GINGER",
+    "RICE_WINE",
+    "SALT",
+    "COOKING_OIL"
+  ],
+  "category": "MEAT",
+  "cookware": "STEAMER",
+  "en": {
+    "name": "Steamed Chicken with Scallion Oil (蔥油雞)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "Boneless chicken thighs",
+            "amount": 2,
+            "unit": "pcs"
+          },
+          {
+            "name": "Salt",
+            "amount": 1,
+            "unit": "tsp"
+          },
+          {
+            "name": "Rice wine",
+            "amount": 1,
+            "unit": "tbsp"
+          },
+          {
+            "name": "Ginger",
+            "amount": 3,
+            "unit": "slices"
+          }
+        ]
+      }
+    ],
+    "sauce": [
+      {
+        "name": "Scallions, finely chopped",
+        "amount": 3,
+        "unit": "stalks"
+      },
+      {
+        "name": "Ginger, minced",
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Salt",
+        "amount": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Cooking oil",
+        "amount": 3,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Chicken juices from the plate",
+        "amount": 2,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Rub the chicken all over with the salt and rice wine and rest 20 minutes. Lay it skin-side up on a plate with the ginger slices underneath."
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "Add 1 cup of water to the outer pot and steam until the switch pops up (about 20 minutes); rest 10 minutes with the lid on, so it finishes cooking gently and stays juicy.",
+          "Put the chopped scallion, minced ginger and salt in a heatproof bowl; heat the oil until just smoking and pour it over so it sizzles, then stir in the chicken juices.",
+          "Slice the chicken and spoon the scallion oil over the top."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "蔥油雞",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "去骨雞腿排",
+            "amount": 2,
+            "unit": "片"
+          },
+          {
+            "name": "鹽",
+            "amount": 1,
+            "unit": "茶匙"
+          },
+          {
+            "name": "米酒",
+            "amount": 1,
+            "unit": "大匙"
+          },
+          {
+            "name": "薑",
+            "amount": 3,
+            "unit": "片"
+          }
+        ]
+      }
+    ],
+    "sauce": [
+      {
+        "name": "蔥（切末）",
+        "amount": 3,
+        "unit": "支"
+      },
+      {
+        "name": "薑末",
+        "amount": 1,
+        "unit": "大匙"
+      },
+      {
+        "name": "鹽",
+        "amount": 0.5,
+        "unit": "茶匙"
+      },
+      {
+        "name": "食用油",
+        "amount": 3,
+        "unit": "大匙"
+      },
+      {
+        "name": "盤中蒸出的雞汁",
+        "amount": 2,
+        "unit": "大匙"
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "雞腿均勻抹上鹽與米酒，靜置 20 分鐘；盤底墊薑片，雞皮朝上放好。"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "外鍋加 1 杯水，蒸到開關跳起（約 20 分鐘），再悶 10 分鐘，用餘溫慢慢熟成才多汁。",
+          "蔥末、薑末、鹽放入耐熱碗，油燒到微冒煙後淋上去激香，再拌入雞汁。",
+          "雞腿切塊，淋上蔥油即可。"
+        ]
+      }
+    ]
+  }
+}

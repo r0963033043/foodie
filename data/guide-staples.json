@@ -1,11 +1,11 @@
 {
   "en": {
     "name": "Kitchen Staples",
-    "subtitle": "Everyday grains, dairy and pantry items — and how to keep each one fresh."
+    "subtitle": "Everyday grains, dairy, seafood and pantry items — and how to keep each one fresh."
   },
   "zh": {
     "name": "廚房常備",
-    "subtitle": "穀物、乳蛋與常備食材——逐項保存要訣。"
+    "subtitle": "穀物、乳蛋、海鮮與常備食材——逐項保存要訣。"
   },
   "groups": [
     {
@@ -26,6 +26,48 @@
           "unitCode": "KG",
           "en": { "name": "Rice", "alt": "白米 / 米", "desc": "The staple grain. Short-grain for everyday meals; rinse before cooking for fluffier results. One bowl of cooked rice ≈ half a rice-cup of raw rice (75 ml / 50 g).", "tip": ["Keep in an airtight container in a cool, dark, dry spot — away from the stove, the sink and strong-smelling foods, and out of sunlight.", "To kill weevils, freeze unopened rice for two days, then thaw at room temperature and wipe off any moisture.", "Finish the container before topping it up with new rice; rice weevils are harmless even if accidentally eaten.", "Don't pour away the rice-washing water: the second rinse is good for simmering daikon or bamboo shoots (it mellows their bite), soaking off dried-on grease from dishes, or — once cooled — watering plants."] },
           "zh": { "name": "白米", "alt": "米", "desc": "主食穀物。日常多用短圓米；煮前淘洗，米飯更鬆軟。一碗飯約等於半杯米（75 毫升／50 克）。", "tip": ["以密閉容器存放於陰涼、乾燥、避光處——遠離爐具、水槽與氣味強烈的食材，避免陽光照射。", "除蟲可將未開封的米冷凍兩天，再置於室溫解凍並擦乾水氣。", "容器中的米用完再添新米；米蟲無毒，誤食無害。", "洗米水別倒掉：第二遍洗米水可用來煮白蘿蔔、竹筍去澀增甘，也能浸泡碗盤去油垢，放涼後還可澆花。"] }
+        },
+        {
+          "pantryCode": "GLUTINOUS_RICE",
+          "shelfLife": { "pantry": 180, "fridge": 365 },
+          "unitCode": "KG",
+          "en": { "name": "Glutinous rice", "alt": "糯米 / 圓糯米 / 長糯米", "desc": "Sticky rice. Long-grain for 油飯 and rice dumplings (粽子), short-grain for sweet dishes like 紅豆湯 add-ins and rice cakes.", "tip": ["Store like rice — airtight, cool, dark and dry. It's oilier and bugs love it, so in hot, humid months keep it in the fridge.", "Soak at least 4 hours (or overnight) before steaming; for 電鍋 油飯, use only about 0.8 cup of water per cup of soaked rice so it stays chewy."] },
+          "zh": { "name": "糯米", "alt": "圓糯米／長糯米", "desc": "黏性高的米。長糯米做油飯、肉粽；圓糯米做甜點，如加進紅豆湯、做年糕。", "tip": ["保存方式同白米：密封、陰涼、避光、乾燥。糯米較易生蟲，夏季濕熱時改放冷藏。", "蒸煮前至少泡 4 小時（或隔夜）；電鍋炊油飯時，泡過的米每杯只加約 0.8 杯水，口感才會 Q。"] }
+        },
+        {
+          "pantryCode": "NOODLES",
+          "shelfLife": { "pantry": 365, "fridge": 4, "freezer": 30 },
+          "unitCode": "PACK",
+          "en": { "name": "Noodles", "alt": "麵條 / 乾麵 / 生麵", "desc": "Dried noodles, fresh noodles and rice vermicelli (米粉) — for soup noodles, dry-mixed noodles and quick one-bowl meals.", "tip": ["Dried noodles and vermicelli: reseal the bag (or clip it) and keep cool and dry, away from strong smells.", "Fresh noodles: refrigerate and use within 3–4 days, or split into single portions and freeze. Cook from frozen in plenty of boiling water — don't thaw, or they turn sticky."] },
+          "zh": { "name": "麵條", "alt": "乾麵／生麵／米粉", "desc": "乾麵條、生麵與米粉——煮湯麵、乾拌麵或一碗搞定的快速餐。", "tip": ["乾麵與米粉：開封後夾緊或密封，放陰涼乾燥處，遠離氣味重的東西。", "生麵：冷藏 3～4 天內吃完，或分成一餐份冷凍。冷凍麵直接下大滾水煮，不要退冰，否則會黏糊。"] }
+        },
+        {
+          "pantryCode": "GLASS_NOODLES",
+          "shelfLife": { "pantry": 365 },
+          "unitCode": "PACK",
+          "en": { "name": "Glass noodles", "alt": "冬粉 / 粉絲", "desc": "Mung-bean vermicelli — in soups, hot pot, 螞蟻上樹 and under steamed garlic shrimp, soaking up all the juices.", "tip": ["Keep the bundles sealed, cool and dry — they last a long time.", "Soak in cold or warm water about 10 minutes before steaming or stir-frying; for soups add them dry at the very end."] },
+          "zh": { "name": "冬粉", "alt": "粉絲", "desc": "綠豆做的粉絲——煮湯、火鍋、螞蟻上樹，或墊在蒜蓉蒸蝦下吸飽湯汁。", "tip": ["密封放陰涼乾燥處，可保存很久。", "蒸或炒之前先泡冷水或溫水約 10 分鐘；煮湯則最後直接放入。"] }
+        },
+        {
+          "pantryCode": "JOB_TEARS",
+          "shelfLife": { "pantry": 180, "fridge": 365 },
+          "unitCode": "PACK",
+          "en": { "name": "Job's tears", "alt": "薏仁 / 小薏仁 / 大薏仁", "desc": "Chewy pearl barley-like grain — in 四神湯, sweet 薏仁湯 with mung or red beans, or cooked with rice.", "tip": ["High in oil, so it goes rancid and attracts bugs: seal airtight and refrigerate, especially in summer.", "Soak 2–4 hours (big 大薏仁 overnight) before cooking; it needs a long cook to turn soft."] },
+          "zh": { "name": "薏仁", "alt": "小薏仁／大薏仁", "desc": "Q 彈的穀物——煮四神湯、綠豆薏仁、紅豆薏仁，或混白米一起煮。", "tip": ["油脂含量高，容易油耗、生蟲：密封冷藏，夏天尤其要冰。", "煮前泡水 2～4 小時（大薏仁泡隔夜）；需要久煮才會軟。"] }
+        },
+        {
+          "pantryCode": "PURPLE_RICE",
+          "shelfLife": { "pantry": 180, "fridge": 365 },
+          "unitCode": "PACK",
+          "en": { "name": "Purple glutinous rice", "alt": "紫米 / 黑糯米", "desc": "Sticky black-purple rice — for purple-rice porridge with red beans or longan, and 紫米飯糰.", "tip": ["Store like glutinous rice: airtight, cool and dry, refrigerated in hot months.", "Soak at least 4 hours (or overnight) — the bran layer takes a long time to soften."] },
+          "zh": { "name": "紫米", "alt": "黑糯米", "desc": "黑紫色的糯米——煮紫米紅豆粥、桂圓紫米粥或做紫米飯糰。", "tip": ["保存方式同糯米：密封、陰涼乾燥，濕熱月份改冷藏。", "煮前至少泡 4 小時（或隔夜）——外層米糠很難煮軟。"] }
+        },
+        {
+          "pantryCode": "SAGO",
+          "shelfLife": { "pantry": 365 },
+          "unitCode": "PACK",
+          "en": { "name": "Sago pearls", "alt": "西谷米 / 西米", "desc": "Tiny starch pearls that turn clear and chewy — for 芋頭西米露 and coconut desserts.", "tip": ["Keep sealed in a dry cupboard.", "Cook in plenty of boiling water about 10 minutes until only a white dot remains, cover and rest 10 minutes until clear, then rinse in cold water so they don't stick."] },
+          "zh": { "name": "西谷米", "alt": "西米", "desc": "煮熟後變透明 Q 彈的小珍珠——做芋頭西米露、椰奶甜品。", "tip": ["密封放乾燥櫥櫃。", "大量滾水煮約 10 分鐘到只剩中心小白點，熄火蓋上悶 10 分鐘至全透明，再沖冷水避免黏在一起。"] }
         }
       ]
     },
@@ -40,6 +82,27 @@
           "unitCode": "CARTON",
           "en": { "name": "Milk", "alt": "鮮奶 / 牛奶", "desc": "Fresh dairy milk for drinking, cereal and cooking. Keep cold and watch the date.", "tip": "Keep at the back of the fridge, not the door; finish within 5–7 days of opening." },
           "zh": { "name": "鮮奶", "alt": "牛奶", "desc": "鮮乳，可直飲、配麥片或入菜。需全程冷藏並留意效期。", "tip": "放冷藏內側而非門邊；開封後 5–7 天內喝完。" }
+        },
+        {
+          "pantryCode": "CHEESE",
+          "shelfLife": { "fridge": 14, "freezer": 60 },
+          "unitCode": "PACK",
+          "en": { "name": "Cheese", "alt": "起司 / 乳酪片", "desc": "Sliced and shredded cheese for toast, sandwiches, baked rice and egg dishes.", "tip": ["After opening, press out the air and reseal (or move to a zip bag) so it doesn't dry out or pick up fridge smells; slices keep about a week once open.", "Shredded and sliced cheese freeze well for cooking — melt it from frozen on toast or baked dishes."] },
+          "zh": { "name": "起司", "alt": "乳酪片／起司絲", "desc": "起司片與起司絲——烤吐司、三明治、焗烤與蛋料理用。", "tip": ["開封後擠出空氣密封（或改裝夾鏈袋），避免變乾或吸附冰箱異味；起司片開封後約一週內用完。", "起司絲、起司片可冷凍備用，焗烤或烤吐司時直接使用，免退冰。"] }
+        },
+        {
+          "pantryCode": "BUTTER",
+          "shelfLife": { "fridge": 30, "freezer": 180 },
+          "unitCode": "BOX",
+          "en": { "name": "Butter", "alt": "奶油", "desc": "For toast, baking, and finishing sauces or pan-fried fish and steak.", "tip": ["Keep tightly wrapped in the main fridge (not the door) — butter absorbs other smells easily.", "Cut a block into tablespoon portions, wrap and freeze; take out only what you need."] },
+          "zh": { "name": "奶油", "alt": "無鹽／有鹽奶油", "desc": "塗吐司、烘焙，或為醬汁、煎魚與牛排收尾增香。", "tip": ["包緊後放冷藏室內側（不要放門邊）——奶油很容易吸附其他氣味。", "整塊切成一大匙一份，分別包好冷凍，需要多少拿多少。"] }
+        },
+        {
+          "pantryCode": "YOGURT",
+          "shelfLife": { "fridge": 7 },
+          "unitCode": "BOX",
+          "en": { "name": "Yogurt", "alt": "優格 / 優酪乳", "desc": "Plain or sweetened yogurt for breakfast, fruit bowls and marinades.", "tip": ["Always scoop with a clean, dry spoon; once opened finish within about 5 days.", "The clear liquid on top is whey — just stir it back in. Pink, fuzzy spots or a fizzy smell mean throw it out."] },
+          "zh": { "name": "優格", "alt": "優酪乳", "desc": "原味或調味優格，可當早餐、配水果或用來醃肉。", "tip": ["每次用乾淨、乾燥的湯匙挖取；開封後約 5 天內吃完。", "表面的透明液體是乳清，拌回去即可；若出現粉紅色、毛狀斑點或發酵冒泡味就要丟棄。"] }
         }
       ]
     },
@@ -54,6 +117,69 @@
           "unitCode": "PCS",
           "en": { "name": "Eggs", "alt": "雞蛋 / 蛋", "desc": "The kitchen all-rounder. Fry, boil, steam (chawanmushi), or bind and batter.", "tip": "Store in the carton, pointed end down; best within 3–4 weeks." },
           "zh": { "name": "雞蛋", "alt": "蛋", "desc": "廚房萬用食材。煎、煮、蒸（茶碗蒸）或作裹粉與黏合皆可。", "tip": "連蛋盒尖端朝下冷藏，3–4 週內食用最佳。" }
+        },
+        {
+          "pantryCode": "CENTURY_EGG",
+          "shelfLife": { "pantry": 30, "fridge": 60 },
+          "unitCode": "PCS",
+          "en": { "name": "Century egg", "alt": "皮蛋", "desc": "Cured duck egg with jelly-like white and creamy yolk — with tofu (皮蛋豆腐), in congee, or in 三色蛋.", "tip": ["Keep in a cool spot or the fridge; don't wash them before storing.", "To peel cleanly, chill first; for a firm, non-runny yolk, steam 5 minutes before cutting. Cut with a thread or a wet knife."] },
+          "zh": { "name": "皮蛋", "alt": "", "desc": "醃製鴨蛋，蛋白如膠、蛋黃綿密——做皮蛋豆腐、皮蛋瘦肉粥或三色蛋。", "tip": ["放陰涼處或冷藏，保存前不要水洗。", "先冰過比較好剝；想要蛋黃不流心可先蒸 5 分鐘再切，用棉線或沾濕的刀切較漂亮。"] }
+        },
+        {
+          "pantryCode": "SALTED_EGG",
+          "shelfLife": { "fridge": 30 },
+          "unitCode": "PCS",
+          "en": { "name": "Salted egg", "alt": "鹹蛋 / 鹹鴨蛋", "desc": "Cooked salted duck egg with a rich, oily yolk — salted-egg bitter melon, salted-egg pumpkin, 三色蛋 or with congee.", "tip": ["Store-bought salted eggs are already cooked: refrigerate and eat within the date on the pack.", "Once cut, cover and use within 2 days. Mash the yolk with a fork before stir-frying so it foams evenly."] },
+          "zh": { "name": "鹹蛋", "alt": "鹹鴨蛋", "desc": "熟的鹹鴨蛋，蛋黃油潤——鹹蛋苦瓜、金沙南瓜、三色蛋或配稀飯。", "tip": ["市售鹹蛋多半已煮熟：冷藏並在包裝效期內吃完。", "切開後蓋好 2 天內吃完。炒之前先把蛋黃用叉子壓碎，才會炒出均勻的泡沫。"] }
+        }
+      ]
+    },
+    {
+      "code": "SEAFOOD",
+      "emoji": "🦐",
+      "name": [{"en": "Seafood"}, {"zh": "海鮮"}],
+      "items": [
+        {
+          "pantryCode": "SHRIMP",
+          "shelfLife": { "fridge": 1, "freezer": 90 },
+          "unitCode": "GRAM",
+          "en": { "name": "Shrimp", "alt": "蝦子 / 蝦仁 / 白蝦", "desc": "Whole shrimp or peeled shrimp — steamed with garlic, stir-fried with egg, or added to chawanmushi and fried rice.", "tip": ["Fresh shrimp go off fast: refrigerate and cook the same or next day.", "To freeze, rinse, pat dry and freeze in a flat bag — or in a box just covered with water, so the ice glaze stops freezer burn.", "Thaw overnight in the fridge, or seal in a bag under cold running water; never at room temperature.", "Devein by sliding a toothpick under the second shell segment and pulling the vein out."] },
+          "zh": { "name": "蝦子", "alt": "蝦仁／白蝦", "desc": "帶殼蝦或蝦仁——蒜蓉蒸、滑蛋炒，或加進茶碗蒸、炒飯。", "tip": ["生蝦很容易壞：冷藏並在當天或隔天煮掉。", "冷凍前沖洗擦乾，平鋪裝袋冷凍；或放保鮮盒加水剛好淹過再冷凍，冰衣可防凍傷。", "解凍請放冷藏一晚，或密封後以流動冷水解凍；不要放室溫退冰。", "去腸泥：用牙籤從蝦背第二節穿入，輕輕挑出即可。"] }
+        },
+        {
+          "pantryCode": "CLAMS",
+          "shelfLife": { "fridge": 2, "freezer": 30 },
+          "unitCode": "GRAM",
+          "en": { "name": "Clams", "alt": "蛤蜊 / 蛤仔", "desc": "Sweet little clams for clam soup, steamed egg, wine-steamed clams and stir-fries.", "tip": ["Purge sand first: soak in salt water about as salty as the sea (1 tbsp salt per litre), covered and in the dark, for 1–2 hours, then rub the shells clean.", "Store alive in the fridge in a bowl covered with a damp cloth — not sealed in a bag or submerged in water, or they suffocate. Cook within 1–2 days.", "Discard any that stay open when tapped before cooking, or stay shut after cooking.", "Purged clams can be frozen; cook from frozen, straight into boiling liquid."] },
+          "zh": { "name": "蛤蜊", "alt": "蛤仔", "desc": "鮮甜的蛤蜊——煮蛤蜊湯、蛤蜊蒸蛋、酒蒸蛤蜊或快炒。", "tip": ["先吐沙：泡在接近海水鹹度的鹽水（每公升水約 1 大匙鹽），蓋上避光靜置 1～2 小時，再搓洗外殼。", "活蛤蜊放碗裡、蓋上濕布冷藏——不要密封裝袋或泡在水裡，會悶死。1～2 天內煮完。", "煮前敲了不閉合、或煮後不開口的都要丟掉。", "吐完沙可冷凍保存，料理時直接下滾湯，免退冰。"] }
+        },
+        {
+          "pantryCode": "FISH_FILLET",
+          "shelfLife": { "fridge": 2, "freezer": 90 },
+          "unitCode": "GRAM",
+          "en": { "name": "White fish fillet", "alt": "魚片 / 鯛魚片 / 鱸魚", "desc": "Mild white fish (tilapia, sea bass, basa) — steamed with ginger and scallion, in fish soup, or pan-fried.", "tip": ["Pat dry, wrap tightly and keep in the coldest part of the fridge; cook within 1–2 days.", "Freeze in single portions, pressed flat with the air pushed out; thaw overnight in the fridge.", "Rub with a little rice wine and ginger, or rinse with salt water, to take away any fishy smell before steaming."] },
+          "zh": { "name": "魚片", "alt": "鯛魚片／鱸魚", "desc": "肉質溫和的白肉魚（鯛魚、鱸魚、巴沙魚）——薑絲清蒸、煮魚湯或香煎。", "tip": ["擦乾水分、包緊後放冷藏最冷處，1～2 天內料理。", "分成一餐份、壓平擠出空氣後冷凍；前一晚移到冷藏解凍。", "蒸之前抹點米酒、薑片，或用鹽水沖洗，可去除腥味。"] }
+        },
+        {
+          "pantryCode": "SALMON",
+          "shelfLife": { "fridge": 2, "freezer": 90 },
+          "unitCode": "GRAM",
+          "en": { "name": "Salmon", "alt": "鮭魚", "desc": "Rich, fatty fish — pan-fried skin-side down, baked, or steamed and flaked into rice and fried rice.", "tip": ["Refrigerate wrapped and cook within 1–2 days.", "Cut into single fillets before freezing; wrap each tightly in plastic, then bag. Thaw in the fridge — fatty fish loses texture if thawed quickly."] },
+          "zh": { "name": "鮭魚", "alt": "", "desc": "油脂豐富的魚——皮朝下乾煎、烤，或蒸熟剝碎拌飯、炒飯。", "tip": ["包好冷藏，1～2 天內料理。", "冷凍前先切成一片一片，各自用保鮮膜包緊再裝袋；解凍請放冷藏慢慢退冰，急速解凍口感會變差。"] }
+        },
+        {
+          "pantryCode": "SQUID",
+          "shelfLife": { "fridge": 1, "freezer": 90 },
+          "unitCode": "GRAM",
+          "en": { "name": "Squid", "alt": "透抽 / 花枝 / 中卷", "desc": "Squid and cuttlefish — blanched and dipped in 五味醬, stir-fried with celery (三杯中卷), or grilled.", "tip": ["Clean on the day you buy it: pull out the head and innards, remove the clear quill, peel the skin if you like, rinse and pat dry.", "Refrigerate cleaned squid and cook within a day, or freeze in portions; score or slice before freezing so it cooks evenly.", "Cook either very fast (1–2 minutes) or very long — anything in between makes it rubbery."] },
+          "zh": { "name": "透抽", "alt": "花枝／中卷", "desc": "透抽、花枝——汆燙沾五味醬、三杯中卷、芹菜炒花枝或燒烤。", "tip": ["買回當天處理：拔出頭部與內臟、抽掉透明軟骨，可剝皮，洗淨擦乾。", "處理好冷藏一天內料理，或分裝冷凍；先切花或切圈再冷凍，下鍋受熱更均勻。", "要嘛快煮（1～2 分鐘），要嘛久燉——介於中間最容易變硬。"] }
+        },
+        {
+          "pantryCode": "DRIED_SHRIMP",
+          "shelfLife": { "pantry": 60, "fridge": 180, "freezer": 365 },
+          "unitCode": "PACK",
+          "en": { "name": "Dried shrimp", "alt": "蝦米 / 開陽", "desc": "Small sun-dried shrimp — a punch of umami for 油飯, cabbage stir-fries, soups and rice dumplings.", "tip": ["Seal airtight; refrigerate or freeze to keep the colour and stop them going rancid, especially in summer.", "Rinse, then soak in rice wine or water 10 minutes before frying for the best aroma; add the soaking liquid to the dish."] },
+          "zh": { "name": "蝦米", "alt": "開陽", "desc": "曬乾的小蝦——為油飯、炒高麗菜、湯品、肉粽增添鮮味。", "tip": ["密封後冷藏或冷凍，夏天尤其要冰，才能保持顏色、避免油耗。", "沖洗後用米酒或水泡 10 分鐘再爆香最香，泡蝦米的水可一起入菜。"] }
         }
       ]
     },
@@ -68,6 +194,48 @@
           "unitCode": "BOX",
           "en": { "name": "Tofu", "alt": "豆腐", "desc": "Soybean curd, soft to firm. Silken for soups, firm for pan-frying, braising and stir-fries.", "tip": "Once opened, submerge in water and change it daily; use within 3 days." },
           "zh": { "name": "豆腐", "alt": "", "desc": "由黃豆製成，質地由嫩到老。嫩豆腐入湯，板豆腐煎、滷、炒皆宜。", "tip": "開封後泡水冷藏並每日換水，3 天內食用完。" }
+        },
+        {
+          "pantryCode": "EGG_TOFU",
+          "shelfLife": { "fridge": 7 },
+          "unitCode": "BOX",
+          "en": { "name": "Egg tofu", "alt": "雞蛋豆腐", "desc": "Silky tube or box of tofu made with egg — steam, braise, or pan-fry in slices.", "tip": ["Unopened, keep refrigerated and go by the date on the box.", "Once cut, cover and use within 1–2 days. Don't freeze it — it turns spongy and only suits hot pot."] },
+          "zh": { "name": "雞蛋豆腐", "alt": "", "desc": "加了蛋的滑嫩豆腐——可蒸、紅燒或切片香煎。", "tip": ["未開封冷藏，依盒上效期食用。", "切開後蓋好冷藏，1～2 天內吃完。不建議冷凍——會變成海綿狀，只適合煮火鍋。"] }
+        },
+        {
+          "pantryCode": "DRIED_TOFU",
+          "shelfLife": { "fridge": 5, "freezer": 30 },
+          "unitCode": "PACK",
+          "en": { "name": "Dried tofu", "alt": "豆干 / 豆乾", "desc": "Pressed, firm tofu — braised in 滷味, sliced into stir-fries with celery and pork, or cut into a cold side dish.", "tip": ["Refrigerate in a lidded container and use within 3–5 days; if the surface turns slimy or sour-smelling, discard.", "Rinse or blanch briefly before cooking to remove the packing smell.", "Freezes fine for braising — texture gets chewier and soaks up more sauce."] },
+          "zh": { "name": "豆干", "alt": "豆乾", "desc": "壓製的硬豆腐——滷味必備，也可切片和芹菜、肉絲同炒，或做涼拌小菜。", "tip": ["放入有蓋保鮮盒冷藏，3～5 天內吃完；表面黏滑或有酸味就丟棄。", "下鍋前沖洗或略汆燙，去除包裝味。", "可冷凍備滷——口感會更有嚼勁、也更吸滷汁。"] }
+        },
+        {
+          "pantryCode": "RED_BEANS",
+          "shelfLife": { "pantry": 365, "fridge": 365 },
+          "unitCode": "PACK",
+          "en": { "name": "Red beans", "alt": "紅豆", "desc": "Adzuki beans for 紅豆湯, red-bean paste and shaved-ice toppings.", "tip": ["Keep airtight in a cool, dry spot; in summer, move to the fridge to keep bean weevils out. Freezing a new bag for two days kills any eggs.", "Soak 4–8 hours before cooking (in the fridge on hot days); soaked beans can be frozen, which also helps them cook soft faster.", "Cooked red beans freeze well in portions for about a month."] },
+          "zh": { "name": "紅豆", "alt": "", "desc": "做紅豆湯、紅豆泥與剉冰配料。", "tip": ["密封放陰涼乾燥處；夏季改放冷藏以防豆象。新買的整包先冷凍兩天可殺死蟲卵。", "煮前泡水 4～8 小時（天熱放冰箱泡）；泡好的紅豆可先冷凍，煮時更容易軟爛。", "煮好的紅豆分裝冷凍約可放一個月。"] }
+        },
+        {
+          "pantryCode": "MUNG_BEANS",
+          "shelfLife": { "pantry": 365, "fridge": 365 },
+          "unitCode": "PACK",
+          "en": { "name": "Mung beans", "alt": "綠豆", "desc": "Small green beans — cooling 綠豆湯 in summer, mung-bean congee and sprouting.", "tip": ["Store like red beans: airtight, cool and dry; refrigerate in hot, humid months.", "No soaking needed for 綠豆湯, but a quick soak (or freezing the soaked beans) makes them burst open faster.", "Add sugar only after the beans are soft — sugar too early keeps them hard."] },
+          "zh": { "name": "綠豆", "alt": "", "desc": "夏天消暑綠豆湯、綠豆稀飯，也可以自己發綠豆芽。", "tip": ["保存方式同紅豆：密封、陰涼、乾燥，濕熱月份改放冷藏。", "煮綠豆湯不一定要泡，但先泡一下（或泡過再冷凍）會更快開花。", "豆子煮軟後才加糖——太早加糖豆子會煮不爛。"] }
+        },
+        {
+          "pantryCode": "TOFU_SKIN",
+          "shelfLife": { "fridge": 3, "freezer": 60 },
+          "unitCode": "PACK",
+          "en": { "name": "Tofu skin", "alt": "豆皮 / 生豆包 / 炸豆皮", "desc": "Fresh or fried yuba — soaks up soup and braising liquid; great in hot pot, braises and fish soup.", "tip": ["Fresh tofu skin spoils fast: refrigerate and use within 2–3 days, or freeze in portions.", "Fried tofu skin (炸豆皮) keeps longer; rinse in hot water to remove excess oil before cooking."] },
+          "zh": { "name": "豆皮", "alt": "生豆包／炸豆皮", "desc": "新鮮或油炸的豆皮——吸飽湯汁與滷汁，適合火鍋、滷味、魚湯。", "tip": ["新鮮豆皮很容易壞：冷藏 2～3 天內吃完，或分裝冷凍。", "炸豆皮可放比較久；料理前用熱水沖過去掉多餘油脂。"] }
+        },
+        {
+          "pantryCode": "PEANUTS",
+          "shelfLife": { "pantry": 90, "fridge": 180, "freezer": 365 },
+          "unitCode": "PACK",
+          "en": { "name": "Peanuts", "alt": "花生 / 花生仁", "desc": "Raw shelled peanuts for 花生湯, braised peanuts and 四神 sweet soups; roasted ones for garnishing.", "tip": ["Raw peanuts go rancid and can grow aflatoxin mould in humid heat: seal and refrigerate or freeze.", "Throw out any that are mouldy, shrivelled or taste bitter.", "For soft 花生湯 fast: soak overnight, drain, then freeze overnight before cooking."] },
+          "zh": { "name": "花生", "alt": "花生仁", "desc": "生花生仁煮花生湯、滷花生；熟花生撒在菜上增香。", "tip": ["生花生在濕熱環境容易油耗、長黃麴毒素：密封冷藏或冷凍。", "發霉、乾癟或吃起來苦的要丟掉。", "想快速煮出綿軟花生湯：泡水一晚、瀝乾後再冷凍一晚再煮。"] }
         }
       ]
     },
@@ -82,6 +250,41 @@
           "unitCode": "PCS",
           "en": { "name": "Dumplings", "alt": "水餃 / 餃子", "desc": "Pork- or veg-filled wrappers, usually kept frozen. Boil, pan-fry as potstickers, or steam.", "tip": "Freeze on a tray first so they don't clump, then bag; cook straight from frozen." },
           "zh": { "name": "水餃", "alt": "餃子", "desc": "包入豬肉或蔬菜的麵皮，多冷凍保存。可水煮、煎成鍋貼或蒸食。", "tip": "先平鋪冷凍定型再裝袋，避免黏在一起；可直接下鍋免解凍。" }
+        },
+        {
+          "pantryCode": "PICKLED_CUCUMBER",
+          "shelfLife": { "pantry": 730, "fridge": 7 },
+          "unitCode": "CAN",
+          "en": { "name": "Pickled cucumber", "alt": "花瓜罐頭 / 醬瓜", "desc": "Sweet-salty canned pickled cucumber — with congee, or chopped into steamed pork (瓜仔肉).", "tip": ["Unopened cans keep for years in a cool cupboard.", "Once opened, move the pickles and their brine to a glass or lidded container and refrigerate; use within about a week.", "Don't pour out the brine — it seasons 瓜仔肉 and braises."] },
+          "zh": { "name": "花瓜", "alt": "醬瓜／花瓜罐頭", "desc": "甜鹹的醃漬小黃瓜罐頭——配稀飯，或切碎做瓜仔肉。", "tip": ["未開封罐頭放陰涼櫥櫃，可保存很久。", "開封後連同醬汁改裝到玻璃或有蓋容器冷藏，約一週內吃完。", "醬汁別倒掉——做瓜仔肉、滷東西都能用來調味。"] }
+        },
+        {
+          "pantryCode": "CANNED_TUNA",
+          "shelfLife": { "pantry": 730, "fridge": 2 },
+          "unitCode": "CAN",
+          "en": { "name": "Canned tuna", "alt": "鮪魚罐頭", "desc": "Ready-to-eat tuna in oil or water — for sandwiches, rice balls, salads and steamed tofu.", "tip": ["Keep unopened cans cool and dry; discard any that are bulging, leaking or badly dented.", "Once opened, move leftovers out of the can into a sealed container and refrigerate; eat within 1–2 days."] },
+          "zh": { "name": "鮪魚罐頭", "alt": "", "desc": "油漬或水煮的即食鮪魚——做三明治、飯糰、沙拉或蒸豆腐。", "tip": ["未開封放陰涼乾燥處；罐身膨脹、漏液或嚴重凹陷就不要吃。", "開封後吃不完要倒出罐子，改裝密封容器冷藏，1～2 天內吃完。"] }
+        },
+        {
+          "pantryCode": "PRESERVED_RADISH",
+          "shelfLife": { "pantry": 180, "fridge": 365 },
+          "unitCode": "PACK",
+          "en": { "name": "Preserved radish", "alt": "菜脯 / 蘿蔔乾", "desc": "Salted, dried daikon — chopped into 菜脯蛋 omelette, steamed with pork, or in congee. Aged black 老菜脯 is used in chicken soup.", "tip": ["Seal and keep in a cool, dry spot; refrigerate once opened, especially in humid weather.", "Rinse or soak 10 minutes to remove excess salt before cooking — then go easy on extra salt."] },
+          "zh": { "name": "菜脯", "alt": "蘿蔔乾", "desc": "鹽漬曬乾的白蘿蔔——切碎做菜脯蛋、蒸肉餅或煮粥；陳年老菜脯可燉雞湯。", "tip": ["密封放陰涼乾燥處；開封後冷藏，潮濕季節尤其要冰。", "料理前沖洗或泡水 10 分鐘去除多餘鹽分，之後少加鹽。"] }
+        },
+        {
+          "pantryCode": "TANGYUAN",
+          "shelfLife": { "freezer": 90 },
+          "unitCode": "BAG",
+          "en": { "name": "Tangyuan", "alt": "湯圓 / 小湯圓", "desc": "Glutinous-rice balls, plain or filled with sesame or peanut — in red-bean soup, ginger syrup or 酒釀.", "tip": ["Keep frozen and cook from frozen — thawed tangyuan crack and stick together.", "Drop into boiling water and simmer gently; they're done 1–2 minutes after they float."] },
+          "zh": { "name": "湯圓", "alt": "小湯圓／包餡湯圓", "desc": "糯米做的圓子，原味或包芝麻、花生餡——加進紅豆湯、薑汁糖水或酒釀。", "tip": ["冷凍保存、直接下鍋，退冰後容易裂開黏在一起。", "滾水下鍋轉小火，浮起後再煮 1～2 分鐘即熟。"] }
+        },
+        {
+          "pantryCode": "COCONUT_MILK",
+          "shelfLife": { "pantry": 730, "fridge": 4, "freezer": 60 },
+          "unitCode": "CAN",
+          "en": { "name": "Coconut milk", "alt": "椰奶 / 椰漿", "desc": "Rich canned coconut milk for 西米露, curries and desserts.", "tip": ["Unopened cans keep in the cupboard; shake well before opening.", "Once opened, move to a lidded container, refrigerate and use within 3–4 days — or freeze in ice-cube trays."] },
+          "zh": { "name": "椰奶", "alt": "椰漿", "desc": "濃郁的罐裝椰奶——做西米露、咖哩與甜品。", "tip": ["未開封放櫥櫃常溫；開罐前先搖勻。", "開封後倒進有蓋容器冷藏，3～4 天內用完，或倒入製冰盒冷凍。"] }
         }
       ]
     },
@@ -96,6 +299,48 @@
           "unitCode": "PACK",
           "en": { "name": "Dried shiitake mushroom", "alt": "乾香菇 / 冬菇", "desc": "Shiitake dried for a deeper, concentrated umami. Rehydrate for braises, soups, sticky rice and stir-fries; the soaking liquid doubles as stock.", "tip": ["Keep airtight with the desiccant packet in a cool, dark, dry spot; in humid weather move to the fridge or freezer to keep out moisture and bugs.", "Soak in cold water 2–4 hours (or overnight in the fridge) for the fullest umami; short on time, use warm water around 40°C for an hour — never above 50°C, which destroys the aroma. Ready when the stem has no hard core and the cap is plump.", "Quickest fix: put equal parts dried shiitake and warm water in a sealed container with a pinch of sugar (speeds absorption and keeps the umami in) and a spoonful of flour (grabs the grit), shake it up and down about 60 times, then let it sit about 10 minutes — softened and ready to use. Or microwave them in sugar water (2 cups water + 1 tsp sugar) on high for 90 seconds.", "Never discard the soaking water — it's natural stock. Let it settle 5–10 minutes, pour off the clear liquid and leave the sediment; use in soups, braises, rice or steamed egg.", "Soaked mushrooms keep about 48 hours in the fridge; don't leave them soaking at room temperature for more than 4 hours."] },
           "zh": { "name": "乾香菇", "alt": "冬菇", "desc": "香菇乾燥後鮮味更濃。泡發後可滷、煮湯、炊油飯或快炒；泡菇水就是現成高湯。", "tip": ["連同乾燥劑密封，存放於陰涼乾燥避光處；潮濕季節改放冷藏或冷凍，防潮防蟲。", "以冷水泡發 2–4 小時（或冷藏泡隔夜）鮮味最足；趕時間可用約 40°C 溫水泡 1 小時，切勿超過 50°C，以免香氣流失。菇柄無硬芯、菇傘飽滿即泡發完成。", "最速泡發法：於可密閉容器中放入等量的乾香菇和溫水，加少許糖（加速吸水並鎖住鮮味）與一匙麵粉（吸附雜質），上蓋完全密封後上下搖晃約 60 下，再靜置約 10 分鐘，即有軟化的香菇可用。亦可用糖水（2 杯水加 1 小匙糖）微波強火 90 秒。", "泡菇水是天然高湯，別倒掉——靜置 5–10 分鐘讓雜質沉澱，取上層清液煮湯、滷菜、炊飯或蒸蛋皆宜。", "泡發後的香菇冷藏約可放 48 小時；室溫浸泡勿超過 4 小時。"] }
+        },
+        {
+          "pantryCode": "RED_DATES",
+          "shelfLife": { "pantry": 90, "fridge": 365 },
+          "unitCode": "PACK",
+          "en": { "name": "Red dates", "alt": "紅棗 / 紅棗乾", "desc": "Dried jujubes — gently sweet in chicken soup, herbal soups, tea and sweet soups.", "tip": ["Keep sealed; in Taiwan's humidity they mould or get bugs at room temperature, so the fridge is best after opening.", "Snip or slit each date before simmering so the sweetness comes out."] },
+          "zh": { "name": "紅棗", "alt": "", "desc": "乾燥的紅棗——燉雞湯、藥膳、泡茶與甜湯都能增添溫潤甜味。", "tip": ["密封保存；台灣潮濕，常溫容易發霉生蟲，開封後放冷藏最好。", "燉煮前把紅棗剪開或劃一刀，甜味比較出得來。"] }
+        },
+        {
+          "pantryCode": "GOJI",
+          "shelfLife": { "pantry": 90, "fridge": 365 },
+          "unitCode": "PACK",
+          "en": { "name": "Goji berries", "alt": "枸杞", "desc": "Dried red wolfberries — tossed into chicken soup, tea, congee or stir-fried greens at the end.", "tip": ["Seal and refrigerate — they stay red and soft and don't clump or attract bugs.", "Rinse quickly and add in the last few minutes; long cooking turns them sour and mushy."] },
+          "zh": { "name": "枸杞", "alt": "", "desc": "乾燥的紅色枸杞——起鍋前加進雞湯、茶飲、粥或炒青菜。", "tip": ["密封冷藏，能保持紅潤柔軟，不易結塊或生蟲。", "快速沖洗後在最後幾分鐘才加入；煮太久會變酸變爛。"] }
+        },
+        {
+          "pantryCode": "WHITE_FUNGUS",
+          "shelfLife": { "pantry": 180, "fridge": 365 },
+          "unitCode": "PACK",
+          "en": { "name": "White fungus", "alt": "白木耳 / 銀耳", "desc": "Dried snow fungus that turns silky and gelatinous when slow-cooked — the star of 銀耳蓮子湯.", "tip": ["Keep dried white fungus airtight in a cool, dry spot; refrigerate in humid weather.", "Soak 1–2 hours until fully expanded, cut off the hard yellow base and tear into small pieces — smaller pieces release more gel.", "Soaked fungus keeps a day in the fridge; cooked soup keeps 3–4 days."] },
+          "zh": { "name": "白木耳", "alt": "銀耳", "desc": "乾燥的白木耳，久煮後變得滑潤出膠——銀耳蓮子湯的主角。", "tip": ["乾白木耳密封放陰涼乾燥處，潮濕季節改冷藏。", "泡水 1～2 小時至完全展開，剪掉黃色硬蒂後撕成小朵——撕越碎越容易出膠。", "泡發的白木耳冷藏可放一天；煮好的甜湯冷藏 3～4 天。"] }
+        },
+        {
+          "pantryCode": "LOTUS_SEEDS",
+          "shelfLife": { "pantry": 180, "fridge": 365 },
+          "unitCode": "PACK",
+          "en": { "name": "Lotus seeds", "alt": "蓮子", "desc": "Dried (or fresh frozen) lotus seeds — soft and starchy in 銀耳蓮子湯, 四神湯 and sweet soups.", "tip": ["Dried lotus seeds: airtight and refrigerated, as they get bugs easily. Fresh lotus seeds: keep frozen and cook from frozen.", "Remove any green core (it's bitter). Don't soak dried seeds for long — rinse and cook from dry or after a short soak, or they may never soften."] },
+          "zh": { "name": "蓮子", "alt": "", "desc": "乾燥或冷凍新鮮蓮子——煮銀耳蓮子湯、四神湯與甜湯，口感鬆軟。", "tip": ["乾蓮子容易生蟲，密封冷藏；新鮮蓮子冷凍保存，直接下鍋煮。", "有綠色蓮心要挑掉（會苦）。乾蓮子不要泡太久——沖洗後直接煮或稍微泡一下就好，泡太久反而煮不爛。"] }
+        },
+        {
+          "pantryCode": "DRIED_LONGAN",
+          "shelfLife": { "pantry": 90, "fridge": 365 },
+          "unitCode": "PACK",
+          "en": { "name": "Dried longan", "alt": "桂圓 / 龍眼乾 / 桂圓肉", "desc": "Smoky-sweet dried longan flesh — in 桂圓紅棗茶, purple-rice porridge, 桂圓米糕 and winter soups.", "tip": ["Seal and refrigerate — it's sticky and sugary, so it moulds and attracts ants at room temperature.", "Rinse quickly before cooking; it's sweet enough that you can cut back on the sugar."] },
+          "zh": { "name": "桂圓", "alt": "龍眼乾／桂圓肉", "desc": "帶煙燻甜香的龍眼乾——煮桂圓紅棗茶、紫米粥、桂圓米糕與冬季湯品。", "tip": ["密封冷藏——桂圓含糖又黏，常溫容易發霉、招螞蟻。", "料理前快速沖洗；本身很甜，可以少放糖。"] }
+        },
+        {
+          "pantryCode": "HERBAL_PACK",
+          "shelfLife": { "pantry": 90, "fridge": 365, "freezer": 365 },
+          "unitCode": "PACK",
+          "en": { "name": "Herbal soup pack", "alt": "藥膳包 / 燉補藥材", "desc": "Pre-mixed Chinese herbs from the herbal shop — 藥燉排骨, 四神, 燒酒雞 or 薑母鴨 packs (當歸, 川芎, 黃耆, 熟地, 枸杞, 紅棗…).", "tip": ["Herbs mould and get bugs in Taiwan's humidity: keep sealed in the fridge or freezer, not the cupboard.", "Rinse quickly before use — don't soak long or the aroma washes out.", "Buy from a herbal shop that turns over stock, and ask them to match the pack to the dish and the number of servings."] },
+          "zh": { "name": "藥膳包", "alt": "燉補藥材", "desc": "中藥行配好的燉補藥材——藥燉排骨、四神、燒酒雞、薑母鴨等藥包（當歸、川芎、黃耆、熟地、枸杞、紅棗…）。", "tip": ["台灣潮濕，藥材放常溫容易發霉生蟲：密封放冷藏或冷凍。", "使用前快速沖洗即可，不要久泡，香氣會流失。", "到流動快的中藥行購買，告訴老闆要燉什麼、幾人份，請他配好份量。"] }
         }
       ]
     },
@@ -110,6 +355,90 @@
           "unitCode": "BOTTLE",
           "en": { "name": "Soy sauce", "alt": "醬油", "desc": "The backbone seasoning — salty and savory. For braising, dipping, marinades and stir-fries.", "tip": "Cupboard is fine while sealed; refrigerate after opening." },
           "zh": { "name": "醬油", "alt": "", "desc": "基礎調味料，鹹香甘醇。滷煮、沾醬、醃漬與快炒都少不了。", "tip": "未開封可常溫存放；開封後請冷藏。" }
+        },
+        {
+          "pantryCode": "SOY_PASTE",
+          "shelfLife": { "pantry": 365, "fridge": 180 },
+          "unitCode": "BOTTLE",
+          "en": { "name": "Soy paste", "alt": "醬油膏", "desc": "Thick, sweet-salty soy glaze — the classic dip for blanched greens, dumplings and 白斬雞.", "tip": ["Refrigerate after opening and use within about 6 months.", "Wipe the spout and cap clean after use — the sugary rim is where mould starts."] },
+          "zh": { "name": "醬油膏", "alt": "", "desc": "濃稠甜鹹的醬油膏——燙青菜、水餃、白斬雞的經典沾醬。", "tip": ["開封後冷藏，約 6 個月內用完。", "用完擦乾淨瓶口與瓶蓋——瓶口殘留的糖分最容易發霉。"] }
+        },
+        {
+          "pantryCode": "SALT",
+          "shelfLife": { "pantry": 1095 },
+          "unitCode": "PACK",
+          "en": { "name": "Salt", "alt": "鹽", "desc": "The basic seasoning. Table salt for everyday cooking; sea or rose salt for finishing.", "tip": ["Salt doesn't spoil, but it clumps in humid air: keep it in an airtight jar away from the stove's steam.", "A few grains of rice in the shaker soak up moisture and keep it flowing."] },
+          "zh": { "name": "鹽", "alt": "食鹽", "desc": "最基本的調味料。日常烹調用精鹽，收尾可用海鹽或玫瑰鹽。", "tip": ["鹽不會壞，但潮濕時會結塊：裝密封罐，遠離爐邊蒸氣。", "鹽罐裡放幾粒白米可吸濕，倒起來更順。"] }
+        },
+        {
+          "pantryCode": "SUGAR",
+          "shelfLife": { "pantry": 730 },
+          "unitCode": "PACK",
+          "en": { "name": "Sugar", "alt": "砂糖 / 二砂 / 冰糖", "desc": "White sugar for everyday cooking, raw cane sugar (二砂) for sweet soups, rock sugar (冰糖) for glossy braises.", "tip": ["Keep in an airtight container — it draws ants and absorbs moisture.", "If brown sugar hardens, seal it with a slice of bread or a damp paper towel overnight to soften."] },
+          "zh": { "name": "糖", "alt": "白砂糖／二砂／冰糖", "desc": "白砂糖日常調味，二砂煮甜湯，冰糖讓滷肉油亮。", "tip": ["裝密封罐保存——糖會招螞蟻也會吸濕。", "二砂或黑糖結塊時，放一片吐司或擰乾的濕紙巾密封一晚即可軟化。"] }
+        },
+        {
+          "pantryCode": "BROWN_SUGAR",
+          "shelfLife": { "pantry": 365 },
+          "unitCode": "PACK",
+          "en": { "name": "Brown sugar", "alt": "黑糖", "desc": "Taiwanese dark brown sugar with a deep molasses taste — for ginger tea, sweet potato soup, 黑糖剉冰 and boba syrup.", "tip": ["Seal airtight; it clumps and hardens when it dries out or draws in moisture.", "Hardened brown sugar softens overnight sealed with a slice of bread, or in a few seconds in the microwave with a damp paper towel."] },
+          "zh": { "name": "黑糖", "alt": "", "desc": "帶濃郁焦香的台灣黑糖——煮薑母茶、地瓜湯、黑糖剉冰與珍珠糖漿。", "tip": ["密封保存；太乾或受潮都會結塊變硬。", "結塊時放一片吐司密封一晚，或蓋濕紙巾微波幾秒即可軟化。"] }
+        },
+        {
+          "pantryCode": "RICE_WINE",
+          "shelfLife": { "pantry": 365 },
+          "unitCode": "BOTTLE",
+          "en": { "name": "Rice wine", "alt": "米酒 / 料理米酒", "desc": "Taiwanese cooking rice wine — removes meat and fish odours, and the backbone of sesame-oil chicken and braises.", "tip": ["Cap tightly and keep in a cool, dark cupboard; the alcohol keeps it fine after opening.", "Cooking rice wine (料理米酒) often contains salt — taste before adding more."] },
+          "zh": { "name": "米酒", "alt": "料理米酒", "desc": "台灣料理米酒——去腥提味，也是麻油雞、滷肉的靈魂。", "tip": ["旋緊瓶蓋放陰涼避光櫥櫃；有酒精，開封後常溫保存即可。", "料理米酒多半含鹽，調味前先試味道。"] }
+        },
+        {
+          "pantryCode": "BLACK_VINEGAR",
+          "shelfLife": { "pantry": 365 },
+          "unitCode": "BOTTLE",
+          "en": { "name": "Black vinegar", "alt": "烏醋", "desc": "Mellow, fruity Taiwanese black vinegar — for thick soups, dumpling dip, noodles and cold dishes.", "tip": ["Fine in the cupboard even after opening; keep it away from heat and sunlight.", "A little sediment at the bottom is natural."] },
+          "zh": { "name": "烏醋", "alt": "", "desc": "溫潤帶果香的烏醋——羹湯、水餃沾醬、乾麵與涼拌菜都適用。", "tip": ["開封後放櫥櫃常溫即可，遠離高溫與日照。", "瓶底少許沉澱屬正常現象。"] }
+        },
+        {
+          "pantryCode": "WHITE_PEPPER",
+          "shelfLife": { "pantry": 365 },
+          "unitCode": "BOTTLE",
+          "en": { "name": "White pepper", "alt": "白胡椒粉", "desc": "Sharp, earthy ground white pepper — essential for soups, congee, fried chicken and marinades.", "tip": ["Keep airtight, away from the stove's heat and light; ground pepper loses its punch after about 6 months.", "Shake it over the dish, not over a steaming pot — steam gets in and clumps it."] },
+          "zh": { "name": "白胡椒粉", "alt": "", "desc": "辛香的白胡椒粉——煮湯、稀飯、鹹酥雞與醃肉必備。", "tip": ["密封、遠離爐火與光線；磨成粉的胡椒約半年後香氣明顯變淡。", "不要直接對著冒蒸氣的鍋子撒，水氣跑進瓶裡容易結塊。"] }
+        },
+        {
+          "pantryCode": "OYSTER_SAUCE",
+          "shelfLife": { "fridge": 180 },
+          "unitCode": "BOTTLE",
+          "en": { "name": "Oyster sauce", "alt": "蠔油", "desc": "Thick, savoury-sweet sauce — for stir-fried greens, marinades, noodles and steamed dishes.", "tip": ["Refrigerate after opening and use within about 6 months.", "Wipe the rim after use; a sour smell or mould means discard."] },
+          "zh": { "name": "蠔油", "alt": "", "desc": "濃稠鹹甜的醬料——炒青菜、醃肉、拌麵和蒸菜都好用。", "tip": ["開封後冷藏，約 6 個月內用完。", "用完擦乾淨瓶口；有酸味或發霉就要丟掉。"] }
+        },
+        {
+          "pantryCode": "MIRIN",
+          "shelfLife": { "pantry": 180 },
+          "unitCode": "BOTTLE",
+          "en": { "name": "Mirin", "alt": "味醂 / 味霖", "desc": "Sweet Japanese rice seasoning — adds gloss and mild sweetness to teriyaki, chawanmushi, simmered dishes and soups.", "tip": ["True mirin (本味醂) is fine in a cool, dark cupboard after opening; don't refrigerate it or the sugar crystallises.", "Mirin-style seasoning (味醂風調味料) has little alcohol — refrigerate that one after opening."] },
+          "zh": { "name": "味醂", "alt": "味霖", "desc": "日式甜米調味料——照燒、茶碗蒸、燉煮與湯品增添光澤與柔和甜味。", "tip": ["本味醂開封後放陰涼避光櫥櫃即可，冷藏反而會讓糖分結晶。", "「味醂風調味料」酒精含量低，開封後要冷藏。"] }
+        },
+        {
+          "pantryCode": "DOUBANJIANG",
+          "shelfLife": { "fridge": 365 },
+          "unitCode": "BOTTLE",
+          "en": { "name": "Chili bean paste", "alt": "豆瓣醬 / 辣豆瓣醬", "desc": "Fermented broad-bean and chili paste — the base of mapo tofu, beef noodle soup and 豆瓣魚.", "tip": ["Refrigerate after opening and always scoop with a clean, dry spoon.", "Pour a thin layer of oil over the surface to keep air out and mould away."] },
+          "zh": { "name": "豆瓣醬", "alt": "辣豆瓣醬", "desc": "蠶豆與辣椒發酵成的醬——麻婆豆腐、紅燒牛肉麵、豆瓣魚的基底。", "tip": ["開封後冷藏，每次用乾淨乾燥的湯匙挖取。", "表面倒一層薄油隔絕空氣，比較不會發霉。"] }
+        },
+        {
+          "pantryCode": "FERMENTED_BLACK_BEANS",
+          "shelfLife": { "pantry": 180, "fridge": 365 },
+          "unitCode": "PACK",
+          "en": { "name": "Fermented black beans", "alt": "豆豉 / 蔭豉", "desc": "Salty, savoury fermented soybeans — steamed ribs (豆豉排骨), steamed fish, clams and stir-fries.", "tip": ["Keep sealed; refrigerate after opening.", "Rinse briefly to remove excess salt, and lightly crush before using to release the flavour."] },
+          "zh": { "name": "豆豉", "alt": "蔭豉", "desc": "鹹香的發酵黑豆——豆豉蒸排骨、蒸魚、炒蛤蜊與快炒。", "tip": ["密封保存，開封後冷藏。", "使用前略為沖洗去除多餘鹽分，稍微壓碎更出味。"] }
+        },
+        {
+          "pantryCode": "STARCH",
+          "shelfLife": { "pantry": 365 },
+          "unitCode": "PACK",
+          "en": { "name": "Starch", "alt": "太白粉 / 玉米粉 / 馬鈴薯粉", "desc": "Potato starch (太白粉) or cornstarch — for thickening soups, coating meat to keep it tender, and frying batter.", "tip": ["Seal airtight and keep dry — it absorbs moisture and smells.", "Always mix with cold water first before stirring into hot liquid, or it lumps."] },
+          "zh": { "name": "太白粉", "alt": "玉米粉／馬鈴薯粉", "desc": "太白粉（馬鈴薯澱粉）或玉米粉——勾芡、抓醃讓肉滑嫩，或做炸粉。", "tip": ["密封乾燥保存——容易吸濕、吸味。", "勾芡要先用冷水調開再倒入熱湯，否則會結塊。"] }
         }
       ]
     },
@@ -124,6 +453,13 @@
           "unitCode": "BOTTLE",
           "en": { "name": "Cooking oil", "alt": "食用油 / 沙拉油", "desc": "Neutral oil for everyday frying and stir-frying. Choose a high smoke point for high heat.", "tip": "Cool, dark place away from the stove; reseal the cap tightly." },
           "zh": { "name": "食用油", "alt": "沙拉油", "desc": "日常煎炒用的中性油。大火烹調宜選發煙點高的油。", "tip": "陰涼避光、遠離爐火，使用後旋緊瓶蓋。" }
+        },
+        {
+          "pantryCode": "SESAME_OIL",
+          "shelfLife": { "pantry": 180, "fridge": 365 },
+          "unitCode": "BOTTLE",
+          "en": { "name": "Sesame oil", "alt": "香油 / 白芝麻油 / 黑麻油", "desc": "White sesame oil (香油) for finishing and dressing; dark sesame oil (黑麻油) for 麻油雞 and postpartum dishes.", "tip": ["Keep in a cool, dark place and use within about 6 months of opening — or refrigerate to keep it longer (it may cloud; that's harmless).", "If it smells like crayons or paint, it's rancid — discard."] },
+          "zh": { "name": "麻油", "alt": "香油／白芝麻油／黑麻油", "desc": "白芝麻油（香油）用於起鍋提香與涼拌；黑麻油用來做麻油雞、月子料理。", "tip": ["放陰涼避光處，開封後約 6 個月內用完；冷藏可放更久（可能變混濁，無害）。", "聞起來有油耗味（像蠟筆或油漆味）就是氧化了，請丟棄。"] }
         }
       ]
     }

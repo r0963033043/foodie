@@ -1,0 +1,99 @@
+{
+  "chefInitial": "C",
+  "servings": 4,
+  "main": [
+    "PEANUTS"
+  ],
+  "uses": [
+    "PEANUTS",
+    "SUGAR"
+  ],
+  "category": "DESSERT",
+  "cookware": "STEAMER",
+  "en": {
+    "name": "Sweet Peanut Soup (花生湯)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "Raw shelled peanuts",
+            "amount": 300,
+            "unit": "g"
+          },
+          {
+            "name": "Water",
+            "amount": 1500,
+            "unit": "ml"
+          },
+          {
+            "name": "Sugar",
+            "amount": 80,
+            "unit": "g"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Soak the peanuts overnight; for the whitest soup, rub off the red skins.",
+          "Drain and freeze the soaked peanuts overnight — ice crystals break the cell walls, so they cook soft in far less time."
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "Put the peanuts (straight from frozen) and water into the inner pot.",
+          "Add 3 cups of water to the outer pot and cook until the switch pops up; rest 30 minutes.",
+          "Repeat with 2 cups in the outer pot once or twice more, until a peanut crushes easily between your fingers.",
+          "Only then stir in the sugar. Great with 油條 or tangyuan."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "花生湯",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "生花生仁",
+            "amount": 300,
+            "unit": "克"
+          },
+          {
+            "name": "水",
+            "amount": 1500,
+            "unit": "毫升"
+          },
+          {
+            "name": "砂糖",
+            "amount": 80,
+            "unit": "克"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "花生泡水一晚；想要湯色白，把紅色薄膜搓掉。",
+          "瀝乾後冷凍一晚——冰晶會破壞細胞壁，煮的時間大幅縮短、口感更綿。"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "冷凍花生直接放入內鍋，加水。",
+          "外鍋加 3 杯水，煮到開關跳起再悶 30 分鐘。",
+          "外鍋再加 2 杯水重複 1～2 輪，直到花生用手指輕輕一壓就碎。",
+          "這時才加糖拌勻。配油條或湯圓都很對味。"
+        ]
+      }
+    ]
+  }
+}

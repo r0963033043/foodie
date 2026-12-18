@@ -1,0 +1,172 @@
+{
+  "chefInitial": "C",
+  "servings": 2,
+  "main": [
+    "EGGPLANT"
+  ],
+  "uses": [
+    "EGGPLANT",
+    "GARLIC",
+    "SOY_PASTE",
+    "BLACK_VINEGAR",
+    "SESAME_OIL",
+    "SUGAR",
+    "CORIANDER"
+  ],
+  "category": "VEG",
+  "cookware": "STEAMER",
+  "en": {
+    "name": "Steamed Eggplant with Garlic Sauce (蒜泥蒸茄子)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "Eggplant",
+            "amount": 2,
+            "unit": "pcs"
+          },
+          {
+            "name": "Cooking oil",
+            "amount": 1,
+            "unit": "tsp"
+          },
+          {
+            "name": "Garlic",
+            "amount": 3,
+            "unit": "cloves"
+          },
+          {
+            "name": "Coriander or scallion",
+            "text": "to taste"
+          }
+        ]
+      }
+    ],
+    "sauce": [
+      {
+        "name": "Soy paste",
+        "amount": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Black vinegar",
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Sugar",
+        "amount": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Sesame oil",
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Water",
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Chili",
+        "text": "optional"
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Cut the eggplant into 8 cm lengths, then quarter each lengthwise. Toss with the oil right away to keep the purple colour.",
+          "Mince the garlic and mix with all the sauce ingredients."
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "Lay the eggplant skin-side down on a plate.",
+          "Add 0.5 cup of water to the outer pot and steam until the switch pops up (about 10 minutes); take it out immediately so it doesn't turn grey.",
+          "Pour the garlic sauce over and top with coriander or scallion. Good warm or chilled."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "蒜泥蒸茄子",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "茄子",
+            "amount": 2,
+            "unit": "條"
+          },
+          {
+            "name": "食用油",
+            "amount": 1,
+            "unit": "茶匙"
+          },
+          {
+            "name": "蒜頭",
+            "amount": 3,
+            "unit": "瓣"
+          },
+          {
+            "name": "香菜或蔥花",
+            "text": "適量"
+          }
+        ]
+      }
+    ],
+    "sauce": [
+      {
+        "name": "醬油膏",
+        "amount": 1.5,
+        "unit": "大匙"
+      },
+      {
+        "name": "烏醋",
+        "amount": 1,
+        "unit": "茶匙"
+      },
+      {
+        "name": "砂糖",
+        "amount": 0.5,
+        "unit": "茶匙"
+      },
+      {
+        "name": "香油",
+        "amount": 1,
+        "unit": "茶匙"
+      },
+      {
+        "name": "水",
+        "amount": 1,
+        "unit": "大匙"
+      },
+      {
+        "name": "辣椒",
+        "text": "可省略"
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "茄子切 8 公分段，再縱切成四條；切好立刻拌油，保持紫色。",
+          "蒜頭切末，與所有醬汁材料調勻。"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "茄子皮朝下排在盤中。",
+          "外鍋加半杯水，蒸到開關跳起（約 10 分鐘），立刻取出以免變色。",
+          "淋上蒜泥醬汁，撒香菜或蔥花。熱吃或冰涼吃都好吃。"
+        ]
+      }
+    ]
+  }
+}

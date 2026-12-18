@@ -1,0 +1,151 @@
+{
+  "chefInitial": "C",
+  "servings": 10,
+  "main": [
+    "EGGS"
+  ],
+  "uses": [
+    "EGGS",
+    "SOY_SAUCE",
+    "SUGAR",
+    "SALT"
+  ],
+  "category": "SIDE",
+  "cookware": "STEAMER",
+  "en": {
+    "name": "Rice-Cooker Tea Eggs (茶葉蛋)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "Eggs",
+            "amount": 10,
+            "unit": "pcs"
+          },
+          {
+            "name": "Black tea (or 2 tea bags)",
+            "amount": 10,
+            "unit": "g"
+          },
+          {
+            "name": "Star anise",
+            "amount": 2,
+            "unit": "pcs"
+          },
+          {
+            "name": "Cinnamon stick",
+            "text": "1 small piece (optional)"
+          },
+          {
+            "name": "Water",
+            "amount": 800,
+            "unit": "ml"
+          }
+        ]
+      }
+    ],
+    "sauce": [
+      {
+        "name": "Soy sauce",
+        "amount": 100,
+        "unit": "ml"
+      },
+      {
+        "name": "Rock sugar",
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Salt",
+        "amount": 1,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Bring the eggs to room temperature. Steam them in the inner pot with 1 cup of water in the outer pot until the switch pops up, then cool in cold water.",
+          "Tap each shell all over with the back of a spoon to make fine cracks — don't peel."
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "Put the cracked eggs, tea, spices, seasonings and water into the inner pot; the liquid should cover the eggs.",
+          "Add 2 cups of water to the outer pot and cook until the switch pops up; repeat with 1 more cup for deeper colour.",
+          "Leave the eggs soaking in the liquid overnight in the fridge — the longer they soak, the more flavour and marbling."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "電鍋茶葉蛋",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "雞蛋",
+            "amount": 10,
+            "unit": "顆"
+          },
+          {
+            "name": "紅茶葉（或茶包 2 包）",
+            "amount": 10,
+            "unit": "克"
+          },
+          {
+            "name": "八角",
+            "amount": 2,
+            "unit": "顆"
+          },
+          {
+            "name": "肉桂",
+            "text": "一小段（可省略）"
+          },
+          {
+            "name": "水",
+            "amount": 800,
+            "unit": "毫升"
+          }
+        ]
+      }
+    ],
+    "sauce": [
+      {
+        "name": "醬油",
+        "amount": 100,
+        "unit": "毫升"
+      },
+      {
+        "name": "冰糖",
+        "amount": 1,
+        "unit": "大匙"
+      },
+      {
+        "name": "鹽",
+        "amount": 1,
+        "unit": "茶匙"
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "雞蛋先回到室溫。放入內鍋、外鍋加 1 杯水蒸到開關跳起，再泡冷水降溫。",
+          "用湯匙背把蛋殼輕敲出細裂紋——不要剝殼。"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "內鍋放入敲裂的蛋、茶葉、香料、調味料與水，液體要淹過蛋。",
+          "外鍋加 2 杯水煮到開關跳起；想要顏色更深，外鍋再加 1 杯水煮第二輪。",
+          "連同滷汁冷藏浸泡一晚——泡越久越入味、花紋越漂亮。"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "chefInitial": "C",
+  "servings": 2,
+  "main": [
+    "KING_OYSTER"
+  ],
+  "uses": [
+    "KING_OYSTER",
+    "GARLIC",
+    "OYSTER_SAUCE",
+    "SESAME_OIL",
+    "SCALLIONS"
+  ],
+  "category": "VEG",
+  "cookware": "STEAMER",
+  "en": {
+    "name": "Steamed King Oyster Mushrooms with Oyster Sauce (蠔油蒸杏鮑菇)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "King oyster mushrooms",
+            "amount": 200,
+            "unit": "g"
+          },
+          {
+            "name": "Garlic",
+            "amount": 2,
+            "unit": "cloves"
+          },
+          {
+            "name": "Scallion",
+            "amount": 1,
+            "unit": "stalk"
+          }
+        ]
+      }
+    ],
+    "sauce": [
+      {
+        "name": "Oyster sauce",
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Soy sauce",
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Sesame oil",
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Water",
+        "amount": 1,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Wipe the mushrooms clean and slice lengthwise about 0.5 cm thick (or cut into thick rounds and score a criss-cross on top).",
+          "Mince the garlic and mix with the sauce."
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "Lay the mushrooms on a plate and spoon the sauce over them.",
+          "Add 0.5 cup of water to the outer pot and steam until the switch pops up (about 10 minutes).",
+          "Sprinkle with chopped scallion and serve."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "蠔油蒸杏鮑菇",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "杏鮑菇",
+            "amount": 200,
+            "unit": "克"
+          },
+          {
+            "name": "蒜頭",
+            "amount": 2,
+            "unit": "瓣"
+          },
+          {
+            "name": "蔥",
+            "amount": 1,
+            "unit": "支"
+          }
+        ]
+      }
+    ],
+    "sauce": [
+      {
+        "name": "蠔油",
+        "amount": 1,
+        "unit": "大匙"
+      },
+      {
+        "name": "醬油",
+        "amount": 1,
+        "unit": "茶匙"
+      },
+      {
+        "name": "香油",
+        "amount": 1,
+        "unit": "茶匙"
+      },
+      {
+        "name": "水",
+        "amount": 1,
+        "unit": "大匙"
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "杏鮑菇擦乾淨，縱切約 0.5 公分厚片（或切厚圓片、表面切十字花刀）。",
+          "蒜頭切末，與醬汁拌勻。"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "杏鮑菇排在盤中，淋上醬汁。",
+          "外鍋加半杯水，蒸到開關跳起（約 10 分鐘）。",
+          "撒上蔥花即可。"
+        ]
+      }
+    ]
+  }
+}

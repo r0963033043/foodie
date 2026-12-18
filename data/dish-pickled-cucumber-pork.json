@@ -1,0 +1,166 @@
+{
+  "chefInitial": "C",
+  "servings": 3,
+  "main": [
+    "GROUND_PORK"
+  ],
+  "uses": [
+    "GROUND_PORK",
+    "PICKLED_CUCUMBER",
+    "GARLIC",
+    "SOY_SAUCE",
+    "WHITE_PEPPER",
+    "RICE_WINE",
+    "STARCH"
+  ],
+  "category": "MEAT",
+  "cookware": "STEAMER",
+  "en": {
+    "name": "Steamed Pork with Pickled Cucumber (瓜仔肉)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "Ground pork (30% fat)",
+            "amount": 300,
+            "unit": "g"
+          },
+          {
+            "name": "Canned pickled cucumber (花瓜)",
+            "amount": 1,
+            "unit": "can"
+          },
+          {
+            "name": "Garlic",
+            "amount": 2,
+            "unit": "cloves"
+          }
+        ]
+      }
+    ],
+    "sauce": [
+      {
+        "name": "Brine from the can",
+        "amount": 2,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Soy sauce",
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Rice wine",
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "White pepper",
+        "amount": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "name": "Cornstarch",
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Water",
+        "amount": 2,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Drain the pickled cucumber (keep the brine) and chop it finely; mince the garlic.",
+          "Mix the pork with the soy sauce, rice wine, white pepper and cornstarch, stirring in one direction until sticky; add the water a little at a time until absorbed.",
+          "Fold in the cucumber, garlic and 2 tbsp of brine, then press the mixture flat into a heatproof bowl."
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "Add 1 cup of water to the outer pot and steam until the switch pops up (about 20 minutes); rest 5 minutes with the lid on.",
+          "Spoon the pork and its juices over rice."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "瓜仔肉",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "豬絞肉（肥三瘦七）",
+            "amount": 300,
+            "unit": "克"
+          },
+          {
+            "name": "花瓜罐頭",
+            "amount": 1,
+            "unit": "罐"
+          },
+          {
+            "name": "蒜頭",
+            "amount": 2,
+            "unit": "瓣"
+          }
+        ]
+      }
+    ],
+    "sauce": [
+      {
+        "name": "花瓜醬汁",
+        "amount": 2,
+        "unit": "大匙"
+      },
+      {
+        "name": "醬油",
+        "amount": 1,
+        "unit": "大匙"
+      },
+      {
+        "name": "米酒",
+        "amount": 1,
+        "unit": "茶匙"
+      },
+      {
+        "name": "白胡椒粉",
+        "amount": 0.25,
+        "unit": "茶匙"
+      },
+      {
+        "name": "太白粉",
+        "amount": 1,
+        "unit": "茶匙"
+      },
+      {
+        "name": "水",
+        "amount": 2,
+        "unit": "大匙"
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "花瓜瀝乾（醬汁留著）切細末；蒜頭切末。",
+          "絞肉加醬油、米酒、白胡椒粉、太白粉，朝同一方向攪拌到出筋；水分次加入、攪到吸收。",
+          "拌入花瓜、蒜末與 2 大匙花瓜醬汁，壓平鋪在耐熱碗中。"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "外鍋加 1 杯水，蒸到開關跳起（約 20 分鐘），再悶 5 分鐘。",
+          "連肉帶湯汁淋在白飯上享用。"
+        ]
+      }
+    ]
+  }
+}

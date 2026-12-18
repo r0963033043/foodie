@@ -263,6 +263,21 @@
           "zh": { "name": "雞胗", "alt": "雞肫", "desc": "結實脆口的胃部肌肉。滷味必備，或與九層塔、薑片快炒。" }
         }
       ]
+    },
+    {
+      "code": "DUCK",
+      "emoji": "🦆",
+      "name": [{"en": "Duck"}, {"zh": "鴨肉"}],
+      "cuts": [
+        {
+          "pantryCode": "DUCK",
+          "shelfLife": { "fridge": 2, "freezer": 90 },
+          "unitCode": "GRAM",
+          "best": ["BRAISE", "STEW", "SOUP", "ROAST"], "worst": ["QUICK"],
+          "en": { "name": "Duck (chopped)", "alt": "鴨肉 / 紅面番鴨", "desc": "Rich, gamey meat with plenty of fat under the skin. Taiwan's muscovy duck (紅面番鴨) is the classic for 薑母鴨, 當歸鴨 and herbal soups; also braised or roasted." },
+          "zh": { "name": "鴨肉", "alt": "紅面番鴨", "desc": "肉味濃郁、皮下油脂豐富。紅面番鴨是薑母鴨、當歸鴨與藥膳湯的經典選擇，也適合滷或烤。" }
+        }
+      ]
     }
   ]
 }

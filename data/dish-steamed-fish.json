@@ -1,0 +1,175 @@
+{
+  "chefInitial": "C",
+  "servings": 2,
+  "main": [
+    "FISH_FILLET"
+  ],
+  "uses": [
+    "FISH_FILLET",
+    "GINGER",
+    "SCALLIONS",
+    "CHILI",
+    "RICE_WINE",
+    "SOY_SAUCE",
+    "SUGAR",
+    "COOKING_OIL"
+  ],
+  "category": "MEAT",
+  "cookware": "STEAMER",
+  "en": {
+    "name": "Steamed Fish with Ginger & Scallion (清蒸魚)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "White fish fillet (or a small whole fish)",
+            "amount": 300,
+            "unit": "g"
+          },
+          {
+            "name": "Ginger",
+            "amount": 10,
+            "unit": "g"
+          },
+          {
+            "name": "Scallions",
+            "amount": 2,
+            "unit": "stalks"
+          },
+          {
+            "name": "Red chili",
+            "text": "optional"
+          },
+          {
+            "name": "Rice wine",
+            "amount": 1,
+            "unit": "tbsp"
+          },
+          {
+            "name": "Salt",
+            "text": "a pinch"
+          },
+          {
+            "name": "Cooking oil",
+            "amount": 2,
+            "unit": "tbsp"
+          }
+        ]
+      }
+    ],
+    "sauce": [
+      {
+        "name": "Soy sauce",
+        "amount": 1.5,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Sugar",
+        "amount": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Hot water",
+        "amount": 2,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Pat the fish dry and rub with the rice wine and a pinch of salt.",
+          "Cut half the ginger into slices and the rest into fine shreds; cut one scallion into sections and the other into fine shreds. Mix the sauce."
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "Lay the scallion sections and ginger slices on the plate and put the fish on top, so steam can circulate underneath.",
+          "Add 0.5 cup of water to the outer pot for a fillet (1 cup for a whole fish) and steam until the switch pops up.",
+          "Pour off the steaming liquid (it's fishy) and discard the cooked scallion and ginger. Top with the shredded ginger, scallion and chili.",
+          "Pour the sauce around the fish, then drizzle smoking-hot oil over the shreds so they sizzle."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "薑絲清蒸魚",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "白肉魚片（或一條小魚）",
+            "amount": 300,
+            "unit": "克"
+          },
+          {
+            "name": "薑",
+            "amount": 10,
+            "unit": "克"
+          },
+          {
+            "name": "蔥",
+            "amount": 2,
+            "unit": "支"
+          },
+          {
+            "name": "紅辣椒",
+            "text": "可省略"
+          },
+          {
+            "name": "米酒",
+            "amount": 1,
+            "unit": "大匙"
+          },
+          {
+            "name": "鹽",
+            "text": "少許"
+          },
+          {
+            "name": "食用油",
+            "amount": 2,
+            "unit": "大匙"
+          }
+        ]
+      }
+    ],
+    "sauce": [
+      {
+        "name": "醬油",
+        "amount": 1.5,
+        "unit": "大匙"
+      },
+      {
+        "name": "砂糖",
+        "amount": 0.5,
+        "unit": "茶匙"
+      },
+      {
+        "name": "熱水",
+        "amount": 2,
+        "unit": "大匙"
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "魚擦乾，抹上米酒與少許鹽。",
+          "薑一半切片、一半切細絲；蔥一支切段、一支切細絲。醬汁調勻。"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "盤底鋪蔥段與薑片，魚放在上面，讓蒸氣能從底下流通。",
+          "魚片外鍋加半杯水（整條魚加 1 杯），蒸到開關跳起。",
+          "倒掉盤中蒸出的湯汁（腥味重），挑掉蒸過的蔥薑，鋪上薑絲、蔥絲與辣椒。",
+          "醬汁沿盤邊淋入，再把燒到冒煙的熱油淋在蔥薑絲上，激出香氣。"
+        ]
+      }
+    ]
+  }
+}

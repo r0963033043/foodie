@@ -1,0 +1,128 @@
+{
+  "chefInitial": "C",
+  "servings": 4,
+  "main": [
+    "CHICKEN_DRUMSTICK",
+    "BITTER_MELON"
+  ],
+  "uses": [
+    "CHICKEN_DRUMSTICK",
+    "BITTER_MELON",
+    "GINGER",
+    "SALT"
+  ],
+  "category": "SOUP",
+  "cookware": "STEAMER",
+  "en": {
+    "name": "Pineapple & Bitter Melon Chicken Soup (鳳梨苦瓜雞)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "Chicken drumsticks, chopped",
+            "amount": 600,
+            "unit": "g"
+          },
+          {
+            "name": "Bitter melon",
+            "amount": 1,
+            "unit": "pcs"
+          },
+          {
+            "name": "Pickled pineapple (醃鳳梨), with its liquid",
+            "amount": 150,
+            "unit": "g"
+          },
+          {
+            "name": "Ginger",
+            "amount": 3,
+            "unit": "slices"
+          },
+          {
+            "name": "Water",
+            "amount": 1200,
+            "unit": "ml"
+          },
+          {
+            "name": "Salt",
+            "text": "to taste (optional)"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Blanch the chicken in boiling water for 1–2 minutes and rinse.",
+          "Halve the bitter melon, scoop out the seeds and scrape away all the white pith, then cut into large chunks."
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "Put the chicken, bitter melon, pickled pineapple and its liquid, ginger and water into the inner pot.",
+          "Add 2 cups of water to the outer pot and cook until the switch pops up; rest 15 minutes.",
+          "Taste before adding any salt — the pickled pineapple is already salty, sweet and sour."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "鳳梨苦瓜雞湯",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "棒棒腿（剁塊）",
+            "amount": 600,
+            "unit": "克"
+          },
+          {
+            "name": "苦瓜",
+            "amount": 1,
+            "unit": "條"
+          },
+          {
+            "name": "醃鳳梨（含湯汁）",
+            "amount": 150,
+            "unit": "克"
+          },
+          {
+            "name": "薑",
+            "amount": 3,
+            "unit": "片"
+          },
+          {
+            "name": "水",
+            "amount": 1200,
+            "unit": "毫升"
+          },
+          {
+            "name": "鹽",
+            "text": "適量（可省略）"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "雞肉放入滾水汆燙 1～2 分鐘後沖洗。",
+          "苦瓜對切，挖掉籽、把白膜刮乾淨，切大塊。"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "內鍋放入雞肉、苦瓜、醃鳳梨連湯汁、薑片與水。",
+          "外鍋加 2 杯水，煮到開關跳起再悶 15 分鐘。",
+          "加鹽前先試味道——醃鳳梨本身已經鹹甜帶酸。"
+        ]
+      }
+    ]
+  }
+}

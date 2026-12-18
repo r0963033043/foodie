@@ -1,0 +1,108 @@
+{
+  "chefInitial": "C",
+  "servings": 4,
+  "main": [
+    "SWEET_POTATOES"
+  ],
+  "uses": [
+    "SWEET_POTATOES",
+    "GINGER",
+    "BROWN_SUGAR"
+  ],
+  "category": "DESSERT",
+  "cookware": "STEAMER",
+  "en": {
+    "name": "Ginger Sweet Potato Soup (薑汁地瓜湯)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "Sweet potatoes",
+            "amount": 400,
+            "unit": "g"
+          },
+          {
+            "name": "Mature ginger (老薑)",
+            "amount": 30,
+            "unit": "g"
+          },
+          {
+            "name": "Brown sugar",
+            "amount": 60,
+            "unit": "g"
+          },
+          {
+            "name": "Water",
+            "amount": 1000,
+            "unit": "ml"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Peel the sweet potatoes and cut into chunks; soak in water for a few minutes to rinse off surface starch so the soup stays clear.",
+          "Smash or slice the ginger."
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "Put the sweet potatoes, ginger and water into the inner pot.",
+          "Add 1.5 cups of water to the outer pot and cook until the switch pops up.",
+          "Stir in the brown sugar and rest 10 minutes. Add tangyuan if you like — cook them separately and drop them in."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "薑汁地瓜湯",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "地瓜",
+            "amount": 400,
+            "unit": "克"
+          },
+          {
+            "name": "老薑",
+            "amount": 30,
+            "unit": "克"
+          },
+          {
+            "name": "黑糖",
+            "amount": 60,
+            "unit": "克"
+          },
+          {
+            "name": "水",
+            "amount": 1000,
+            "unit": "毫升"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "地瓜去皮切塊，泡水幾分鐘洗掉表面澱粉，湯才會清澈。",
+          "老薑拍扁或切片。"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "內鍋放入地瓜、老薑與水。",
+          "外鍋加 1.5 杯水，煮到開關跳起。",
+          "加入黑糖拌勻，悶 10 分鐘。喜歡的話另外煮湯圓加進來。"
+        ]
+      }
+    ]
+  }
+}

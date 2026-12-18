@@ -2,7 +2,7 @@
   "chefInitial": "C",
   "servings": 4,
   "main": ["BEEF_TOMATO"],
-  "uses": ["BEEF_TOMATO", "ONIONS"],
+  "uses": ["BEEF_TOMATO", "FISH_FILLET", "CLAMS", "YAM", "TOFU_SKIN", "ONIONS", "CELERY", "MIRIN", "WHITE_PEPPER"],
   "category": "SOUP",
   "cookware": "STEAMER",
   "en": {

@@ -1,0 +1,134 @@
+{
+  "chefInitial": "C",
+  "servings": 4,
+  "main": [
+    "PORK_RIBS",
+    "JOB_TEARS"
+  ],
+  "uses": [
+    "PORK_RIBS",
+    "JOB_TEARS",
+    "HERBAL_PACK",
+    "LOTUS_SEEDS",
+    "YAM",
+    "RICE_WINE",
+    "SALT"
+  ],
+  "category": [
+    "TONIC",
+    "SOUP"
+  ],
+  "cookware": "STEAMER",
+  "en": {
+    "name": "Four Herb Soup (四神湯)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "Pork ribs (or cleaned pork intestine)",
+            "amount": 400,
+            "unit": "g"
+          },
+          {
+            "name": "四神 herb pack (淮山, 蓮子, 芡實, 茯苓)",
+            "amount": 1,
+            "unit": "pack"
+          },
+          {
+            "name": "Job's tears",
+            "amount": 50,
+            "unit": "g"
+          },
+          {
+            "name": "Water",
+            "amount": 1500,
+            "unit": "ml"
+          },
+          {
+            "name": "Rice wine (or 當歸酒)",
+            "amount": 2,
+            "unit": "tbsp"
+          },
+          {
+            "name": "Salt",
+            "text": "to taste"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Soak the Job's tears for 2 hours. Rinse the herbs quickly.",
+          "Blanch the pork in boiling water for 2 minutes and rinse. (If using intestine, scrub with salt and flour, rinse well and blanch with ginger.)"
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "Put the pork, herbs, Job's tears and water into the inner pot.",
+          "Add 2 cups of water to the outer pot and cook until the switch pops up; add 1 more cup and cook again until the Job's tears are soft.",
+          "Season with salt and stir in the rice wine just before serving — adding it at the end keeps its aroma."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "四神湯",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "排骨（或處理好的豬小腸）",
+            "amount": 400,
+            "unit": "克"
+          },
+          {
+            "name": "四神料（淮山、蓮子、芡實、茯苓）",
+            "amount": 1,
+            "unit": "包"
+          },
+          {
+            "name": "薏仁",
+            "amount": 50,
+            "unit": "克"
+          },
+          {
+            "name": "水",
+            "amount": 1500,
+            "unit": "毫升"
+          },
+          {
+            "name": "米酒（或當歸酒）",
+            "amount": 2,
+            "unit": "大匙"
+          },
+          {
+            "name": "鹽",
+            "text": "適量"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "薏仁泡水 2 小時；四神料快速沖洗。",
+          "排骨放入滾水汆燙 2 分鐘後沖洗。（用豬小腸的話，先以鹽和麵粉搓洗、沖淨，再加薑片汆燙。）"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "內鍋放入肉、四神料、薏仁與水。",
+          "外鍋加 2 杯水，煮到開關跳起；外鍋再加 1 杯水煮第二輪，至薏仁軟透。",
+          "起鍋前加鹽調味、淋上米酒——最後才加，酒香才留得住。"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "chefInitial": "C",
+  "servings": 3,
+  "main": [
+    "PORK_RIBS"
+  ],
+  "uses": [
+    "PORK_RIBS",
+    "FERMENTED_BLACK_BEANS",
+    "GARLIC",
+    "CHILI",
+    "SOY_SAUCE",
+    "OYSTER_SAUCE",
+    "RICE_WINE",
+    "STARCH",
+    "SESAME_OIL",
+    "SUGAR"
+  ],
+  "category": "MEAT",
+  "cookware": "STEAMER",
+  "en": {
+    "name": "Steamed Pork Ribs with Black Beans (豆豉蒸排骨)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "Pork spare ribs, cut small",
+            "amount": 400,
+            "unit": "g"
+          },
+          {
+            "name": "Fermented black beans",
+            "amount": 1,
+            "unit": "tbsp"
+          },
+          {
+            "name": "Garlic",
+            "amount": 3,
+            "unit": "cloves"
+          },
+          {
+            "name": "Red chili",
+            "text": "optional"
+          }
+        ]
+      }
+    ],
+    "sauce": [
+      {
+        "name": "Soy sauce",
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Oyster sauce",
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Rice wine",
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Sugar",
+        "amount": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Potato starch",
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Sesame oil",
+        "amount": 1,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Soak the ribs in water for 15 minutes to draw out the blood, then drain and pat dry.",
+          "Rinse the black beans and crush lightly; mince the garlic and slice the chili.",
+          "Mix the ribs with the beans, garlic, chili and all the seasonings except the sesame oil; marinate 30 minutes, then stir in the sesame oil."
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "Spread the ribs in a single layer on a heatproof plate.",
+          "Add 1.5 cups of water to the outer pot and steam until the switch pops up; rest 5 minutes with the lid on.",
+          "Serve with the juices spooned over rice."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "豆豉蒸排骨",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "小排骨（剁小塊）",
+            "amount": 400,
+            "unit": "克"
+          },
+          {
+            "name": "豆豉",
+            "amount": 1,
+            "unit": "大匙"
+          },
+          {
+            "name": "蒜頭",
+            "amount": 3,
+            "unit": "瓣"
+          },
+          {
+            "name": "紅辣椒",
+            "text": "可省略"
+          }
+        ]
+      }
+    ],
+    "sauce": [
+      {
+        "name": "醬油",
+        "amount": 1,
+        "unit": "大匙"
+      },
+      {
+        "name": "蠔油",
+        "amount": 1,
+        "unit": "大匙"
+      },
+      {
+        "name": "米酒",
+        "amount": 1,
+        "unit": "大匙"
+      },
+      {
+        "name": "砂糖",
+        "amount": 0.5,
+        "unit": "茶匙"
+      },
+      {
+        "name": "太白粉",
+        "amount": 1,
+        "unit": "大匙"
+      },
+      {
+        "name": "香油",
+        "amount": 1,
+        "unit": "茶匙"
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "排骨泡水 15 分鐘去血水，瀝乾擦乾。",
+          "豆豉沖洗後稍微壓碎；蒜頭切末、辣椒切片。",
+          "排骨加豆豉、蒜末、辣椒與香油以外的調味料抓勻，醃 30 分鐘，最後拌入香油。"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "排骨單層平鋪在耐熱盤中。",
+          "外鍋加 1.5 杯水，蒸到開關跳起，再悶 5 分鐘。",
+          "連同湯汁淋在白飯上享用。"
+        ]
+      }
+    ]
+  }
+}

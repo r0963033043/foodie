@@ -1,0 +1,137 @@
+{
+  "chefInitial": "C",
+  "servings": 2,
+  "main": [
+    "CLAMS",
+    "EGGS"
+  ],
+  "uses": [
+    "CLAMS",
+    "EGGS",
+    "SCALLIONS",
+    "RICE_WINE",
+    "SALT"
+  ],
+  "category": "SIDE",
+  "cookware": "STEAMER",
+  "en": {
+    "name": "Steamed Egg with Clams (蛤蜊蒸蛋)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "Clams",
+            "amount": 200,
+            "unit": "g"
+          },
+          {
+            "name": "Eggs",
+            "amount": 3,
+            "unit": "pcs"
+          },
+          {
+            "name": "Water (about 1.5× the egg volume)",
+            "amount": 230,
+            "unit": "ml"
+          },
+          {
+            "name": "Scallion",
+            "amount": 1,
+            "unit": "stalk"
+          }
+        ]
+      }
+    ],
+    "sauce": [
+      {
+        "name": "Salt",
+        "amount": 0.25,
+        "unit": "tsp"
+      },
+      {
+        "name": "Rice wine",
+        "amount": 1,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Purge the clams in salt water (1 tbsp salt per litre) for 1–2 hours, then rub the shells clean.",
+          "Beat the eggs gently with the water, salt and rice wine — avoid making bubbles — then strain through a sieve.",
+          "Arrange the clams in a shallow heatproof dish and pour the egg over them."
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "Cover the dish with a plate or foil so condensation can't drip in, and prop the rice-cooker lid open with a chopstick — the gentler heat keeps the egg silky instead of honeycombed.",
+          "Add 1 cup of water to the outer pot and steam until the switch pops up (about 15 minutes). The egg is done when the centre is set and the clams have opened.",
+          "Sprinkle with chopped scallion and serve."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "蛤蜊蒸蛋",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "蛤蜊",
+            "amount": 200,
+            "unit": "克"
+          },
+          {
+            "name": "雞蛋",
+            "amount": 3,
+            "unit": "顆"
+          },
+          {
+            "name": "水（約蛋液的 1.5 倍）",
+            "amount": 230,
+            "unit": "毫升"
+          },
+          {
+            "name": "蔥",
+            "amount": 1,
+            "unit": "支"
+          }
+        ]
+      }
+    ],
+    "sauce": [
+      {
+        "name": "鹽",
+        "amount": 0.25,
+        "unit": "茶匙"
+      },
+      {
+        "name": "米酒",
+        "amount": 1,
+        "unit": "茶匙"
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "蛤蜊泡鹽水（每公升水 1 大匙鹽）吐沙 1～2 小時，再搓洗外殼。",
+          "雞蛋加水、鹽、米酒輕輕打散（避免打出泡泡），用濾網過篩。",
+          "蛤蜊排在淺的耐熱盤中，倒入蛋液。"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "盤子蓋上盤子或鋁箔紙防止水滴落，電鍋鍋蓋夾一支筷子留縫——溫和加熱蛋才會滑嫩、不起蜂巢。",
+          "外鍋加 1 杯水，蒸到開關跳起（約 15 分鐘）；中心凝固、蛤蜊開口即完成。",
+          "撒上蔥花即可享用。"
+        ]
+      }
+    ]
+  }
+}

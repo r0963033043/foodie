@@ -75,6 +75,27 @@
           "unitCode": "PCS",
           "en": { "name": "Sweet potato", "alt": "地瓜 / 番薯", "desc": "Sweet, dense root with orange or yellow flesh. Steam, bake or fry; the leaves are eaten too.", "tip": "Cool, dark and airy; never refrigerate — cold turns them hard and off-flavored." },
           "zh": { "name": "地瓜", "alt": "番薯", "desc": "香甜紮實的根莖，橙肉或黃肉。蒸、烤或炸皆宜；地瓜葉也可食用。", "tip": "陰涼、避光、通風；切勿冷藏，低溫會使其變硬走味。" }
+        },
+        {
+          "pantryCode": "TARO",
+          "shelfLife": { "pantry": 14, "freezer": 90 },
+          "unitCode": "PCS",
+          "en": { "name": "Taro", "alt": "芋頭", "desc": "Starchy, fragrant root — steamed, braised with pork, mashed into taro balls (芋圓) or cooked into taro rice and soup.", "tip": ["Don't refrigerate whole taro — cold and damp make it rot. Wrap in newspaper and keep in a cool, airy spot for about two weeks.", "Wear gloves (or oil your hands) when peeling: the sap makes skin itch. If it does, warm your hands over gentle heat or rub with vinegar.", "Peeled and cut, it freezes well: spread the chunks on a tray to freeze, then bag. Cook straight from frozen — no thawing, which turns it mushy."] },
+          "zh": { "name": "芋頭", "alt": "芋仔", "desc": "鬆香的澱粉根莖。清蒸、芋頭扣肉、做芋圓，或煮芋頭飯、芋頭湯都好。", "tip": ["整顆芋頭不要冷藏——低溫潮濕容易腐爛。用報紙包好放陰涼通風處，約可放兩週。", "削皮時戴手套（或手上抹點油），芋頭黏液會讓皮膚發癢；若已發癢，可將手靠近溫火烘一下或用醋搓洗。", "去皮切塊後冷凍效果很好：先平鋪冷凍定型再裝袋；料理時直接下鍋免退冰，解凍反而會變得軟爛。"] }
+        },
+        {
+          "pantryCode": "BAMBOO_SHOOT",
+          "shelfLife": { "fridge": 3, "freezer": 60 },
+          "unitCode": "ROOT",
+          "en": { "name": "Bamboo shoot", "alt": "竹筍 / 綠竹筍", "desc": "Sweet summer green bamboo shoots — chilled as 涼筍 with mayonnaise, in rib soup, or stir-fried.", "tip": ["Bamboo shoots turn bitter by the hour once harvested: cook them the day you buy them if you can.", "Cook unpeeled — whole, in cold water (rice-washing water is even better) — for 30–40 minutes, then cool in the liquid. Cooked shoots keep 3 days in the fridge.", "To freeze, cook first, peel and cut, then freeze in a bag with a little of the cooking liquid."] },
+          "zh": { "name": "竹筍", "alt": "綠竹筍", "desc": "夏季清甜的綠竹筍——做涼筍沾美乃滋、煮排骨湯或快炒。", "tip": ["竹筍採收後會一小時一小時地變苦，最好買回當天就煮。", "帶殼整支冷水下鍋（用洗米水更好），煮 30～40 分鐘後泡在湯汁裡放涼；煮好的筍冷藏約 3 天。", "要冷凍請先煮熟、剝殼切好，連同少許煮筍水裝袋冷凍。"] }
+        },
+        {
+          "pantryCode": "YAM",
+          "shelfLife": { "pantry": 14, "fridge": 21, "freezer": 60 },
+          "unitCode": "ROOT",
+          "en": { "name": "Chinese yam", "alt": "山藥 / 淮山", "desc": "Crisp-slimy yam — raw in salads, or steamed, in soups and congee where it turns soft and starchy.", "tip": ["Whole and uncut: wrap in newspaper and keep in a cool, airy spot for about two weeks.", "Once cut, wrap the cut end tightly in plastic and refrigerate; use within a week or so.", "Peel with gloves (the sap itches), cut into pieces and freeze — add straight from frozen to soup."] },
+          "zh": { "name": "山藥", "alt": "淮山", "desc": "脆中帶黏的山藥——生吃涼拌，或蒸、煮湯、煮粥會變得鬆軟。", "tip": ["整支未切：用報紙包好放陰涼通風處，約可放兩週。", "切開後用保鮮膜包緊切口冷藏，約一週內吃完。", "戴手套削皮（黏液會癢），切塊後冷凍，煮湯直接下鍋免退冰。"] }
         }
       ]
     },
@@ -110,6 +131,13 @@
           "unitCode": "PACK",
           "en": { "name": "Maitake mushroom", "alt": "舞菇 / 舞茸", "desc": "Frilly, deeply savory mushroom — great pan-seared, in soups or folded into rice.", "tip": ["The quickest-spoiling of the common mushrooms — if you won't cook it within a day or two, tear it into pieces and freeze it raw.", "Or heat it right away (microwave with a little salt, vinegar and olive oil) as a marinated side for the week."] },
           "zh": { "name": "舞菇", "alt": "舞茸", "desc": "皺褶花瓣狀、鮮味濃郁——乾煎、煮湯或拌進炊飯都出色。", "tip": ["常見菇類中最不耐放——一兩天內煮不到，就撕成小朵直接生凍。", "或立刻加熱處理（與少許鹽、醋、橄欖油微波拌勻），做成一週份的醃菇常備菜。"] }
+        },
+        {
+          "pantryCode": "KING_OYSTER",
+          "shelfLife": { "fridge": 7 },
+          "unitCode": "PACK",
+          "en": { "name": "King oyster mushroom", "alt": "杏鮑菇", "desc": "Thick, meaty mushroom — scored and pan-fried, grilled, steamed with oyster sauce or tossed in stir-fries.", "tip": ["Don't wash before storing. Wrap each in paper towel, put in a paper or loosely open bag, and refrigerate for about a week.", "Wipe or rinse quickly just before cooking — they soak up water and go slimy."] },
+          "zh": { "name": "杏鮑菇", "alt": "", "desc": "粗壯有嚼勁的菇——切花香煎、燒烤、蠔油蒸或快炒都好。", "tip": ["保存前不洗，每支用紙巾包好，放紙袋或開口袋中冷藏，約一週。", "料理前再用濕布擦或快速沖洗——泡水會吸水變黏。"] }
         }
       ]
     },
@@ -208,6 +236,27 @@
           "unitCode": "PCS",
           "en": { "name": "Pumpkin", "alt": "南瓜 / 金瓜", "desc": "Dense, sweet squash for soups, steaming, braises and pumpkin rice noodles (金瓜米粉).", "tip": ["Whole and uncut: a cool, dark, airy spot keeps it a month or more.", "The knife-friendly prep: wash the skin, microwave the whole squash to soften the hard shell (600W, about 4 minutes — wrap it in a wet cloth or cover it in a heatproof bowl), then scoop out the seeds with a spoon while warm (careful, hot!) and cut into use-sized pieces. Boxed in the fridge, they're grab-and-cook for 3–4 days — five-minute stews, soups or salads.", "Skip the freezer — raw pumpkin turns watery and bland after freezing; if you must, steam and mash it first."] },
           "zh": { "name": "南瓜", "alt": "金瓜", "desc": "厚實香甜的瓜類，煮湯、清蒸、燉煮與金瓜米粉都合適。", "tip": ["整顆未切：陰涼、避光、通風處可放一個月以上。", "好切訣竅：外皮洗淨，整顆微波把硬皮軟化（600W 約 4 分鐘，包上濕布或放耐熱碗加蓋），趁熱用湯匙挖籽（小心燙！），再切成料理用大小。裝保鮮盒冷藏，3～4 天內隨取隨煮——五分鐘就能變出燉菜、湯品或沙拉。", "不建議冷凍——生南瓜凍過口感變得水爛無味；真要冷凍，先蒸熟壓成泥再凍。"] }
+        },
+        {
+          "pantryCode": "EGGPLANT",
+          "shelfLife": { "pantry": 2, "fridge": 5 },
+          "unitCode": "STICK",
+          "en": { "name": "Eggplant", "alt": "茄子", "desc": "Long purple Asian eggplant — silky when steamed, great with garlic sauce, basil (塔香茄子) or braised.", "tip": ["Eggplant dislikes cold: below about 10°C it browns and goes soft. If you'll cook it within 1–2 days, leave it in a cool spot; otherwise wrap each one in paper, bag it and keep in the vegetable drawer for 3–5 days.", "Don't wash or cut until cooking — cut flesh oxidises brown within minutes.", "To keep it purple: toss the cut pieces in a little oil (or a quick dip in salt water) and steam skin-side down."] },
+          "zh": { "name": "茄子", "alt": "", "desc": "細長紫色的台灣茄子——蒸起來滑嫩，搭蒜泥醬、九層塔（塔香茄子）或紅燒都好吃。", "tip": ["茄子怕冷，低於約 10°C 會變褐變軟。1～2 天內會煮就放陰涼處；否則每條用紙包好、裝袋放冷藏蔬果室，約 3～5 天。", "下鍋前再洗再切——切面幾分鐘就會氧化變黑。", "保持紫色的訣竅：切好後先拌少許油（或泡一下鹽水），皮朝下蒸。"] }
+        },
+        {
+          "pantryCode": "BITTER_MELON",
+          "shelfLife": { "fridge": 5 },
+          "unitCode": "PCS",
+          "en": { "name": "Bitter melon", "alt": "苦瓜 / 白玉苦瓜 / 山苦瓜", "desc": "Taiwan's pale white bitter melon is mild and crisp — for pineapple bitter-melon chicken soup, salted-egg stir-fry or chilled with soy paste.", "tip": ["Wrap whole in paper towel, bag and refrigerate; it turns yellow and soft within about 5 days.", "Once cut, scoop out the seeds and the white pith, wrap and use within 1–2 days.", "Less bitter: scrape off the white pith thoroughly, and blanch briefly (or salt and rinse) before cooking."] },
+          "zh": { "name": "苦瓜", "alt": "白玉苦瓜／山苦瓜", "desc": "台灣白玉苦瓜清脆不太苦——煮鳳梨苦瓜雞、鹹蛋炒苦瓜，或冰鎮沾醬油膏。", "tip": ["整條用紙巾包好裝袋冷藏，約 5 天內會變黃變軟。", "切開後挖掉籽與白膜，包好 1～2 天內吃完。", "降低苦味：把白膜刮乾淨，下鍋前先汆燙一下（或抓鹽後沖洗）。"] }
+        },
+        {
+          "pantryCode": "BELL_PEPPER",
+          "shelfLife": { "fridge": 10 },
+          "unitCode": "PCS",
+          "en": { "name": "Bell pepper", "alt": "甜椒 / 青椒", "desc": "Sweet red and yellow peppers and green capsicum — stir-fries, salads, roasting and colour on the plate.", "tip": ["Keep whole and dry in a bag in the vegetable drawer; moisture makes them rot from the stem.", "Cut peppers keep 3–4 days in a container; sliced strips freeze well for stir-fries (cook from frozen)."] },
+          "zh": { "name": "甜椒", "alt": "彩椒／青椒", "desc": "紅黃甜椒與青椒——快炒、沙拉、烤蔬菜，替菜色加顏色。", "tip": ["整顆保持乾燥裝袋放冷藏蔬果室；受潮容易從蒂頭開始爛。", "切開後放保鮮盒 3～4 天內吃完；切條冷凍備炒很方便（直接下鍋）。"] }
         }
       ]
     }

@@ -1,0 +1,114 @@
+{
+  "chefInitial": "C",
+  "servings": 4,
+  "main": [
+    "EGGS",
+    "CENTURY_EGG",
+    "SALTED_EGG"
+  ],
+  "uses": [
+    "EGGS",
+    "CENTURY_EGG",
+    "SALTED_EGG"
+  ],
+  "category": "SIDE",
+  "cookware": "STEAMER",
+  "en": {
+    "name": "Three-Colour Steamed Egg (三色蛋)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "Eggs",
+            "amount": 3,
+            "unit": "pcs"
+          },
+          {
+            "name": "Century eggs",
+            "amount": 2,
+            "unit": "pcs"
+          },
+          {
+            "name": "Salted eggs (cooked)",
+            "amount": 2,
+            "unit": "pcs"
+          },
+          {
+            "name": "Water",
+            "amount": 2,
+            "unit": "tbsp"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Line a small loaf tin or rectangular container with plastic wrap (or brush with oil).",
+          "Steam the century eggs 5 minutes so the yolks firm up, then peel and dice. Peel and dice the salted eggs.",
+          "Separate the fresh eggs. Beat the whites with 1 tbsp water and the yolks with 1 tbsp water, separately — no salt needed, the salted egg seasons it."
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "Scatter the diced century and salted eggs evenly in the tin and pour in the whites.",
+          "Add 1 cup of water to the outer pot and steam until the switch pops up and the whites are set.",
+          "Pour the yolks over the top, add 0.5 cup of water to the outer pot and steam again until set.",
+          "Let it cool completely (chill if you can), then turn out and slice — it cuts cleanly only when cold."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "三色蛋",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "雞蛋",
+            "amount": 3,
+            "unit": "顆"
+          },
+          {
+            "name": "皮蛋",
+            "amount": 2,
+            "unit": "顆"
+          },
+          {
+            "name": "鹹蛋（熟）",
+            "amount": 2,
+            "unit": "顆"
+          },
+          {
+            "name": "水",
+            "amount": 2,
+            "unit": "大匙"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "小長條模或長方形保鮮盒鋪上耐熱保鮮膜（或刷一層油）。",
+          "皮蛋先蒸 5 分鐘讓蛋黃凝固，剝殼切丁；鹹蛋剝殼切丁。",
+          "雞蛋分開蛋白與蛋黃，各加 1 大匙水分別打散——不用加鹽，鹹蛋就夠鹹。"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "皮蛋丁與鹹蛋丁平均鋪入模中，倒入蛋白液。",
+          "外鍋加 1 杯水，蒸到開關跳起、蛋白凝固。",
+          "倒入蛋黃液，外鍋再加半杯水續蒸至凝固。",
+          "完全放涼（最好冷藏）後再脫模切片——冰過才切得漂亮。"
+        ]
+      }
+    ]
+  }
+}

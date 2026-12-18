@@ -1,0 +1,97 @@
+{
+  "chefInitial": "C",
+  "servings": 4,
+  "main": [
+    "MUNG_BEANS"
+  ],
+  "uses": [
+    "MUNG_BEANS",
+    "SUGAR"
+  ],
+  "category": "DESSERT",
+  "cookware": "STEAMER",
+  "en": {
+    "name": "Mung Bean Soup (綠豆湯)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "Mung beans",
+            "amount": 150,
+            "unit": "g"
+          },
+          {
+            "name": "Water",
+            "amount": 1500,
+            "unit": "ml"
+          },
+          {
+            "name": "Sugar (white or raw cane)",
+            "amount": 60,
+            "unit": "g"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Rinse the mung beans and pick out any broken ones. Optional: soak for 1 hour (or soak, drain and freeze overnight) so they burst open faster."
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "Put the beans and water into the inner pot.",
+          "Add 2 cups of water to the outer pot and cook until the switch pops up; leave the lid on for 20 minutes.",
+          "If the beans haven't split open and gone soft, add 1 more cup to the outer pot and cook again.",
+          "Stir in the sugar while hot — only once the beans are soft. Serve warm, or chill for a summer cooler."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "綠豆湯",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "綠豆",
+            "amount": 150,
+            "unit": "克"
+          },
+          {
+            "name": "水",
+            "amount": 1500,
+            "unit": "毫升"
+          },
+          {
+            "name": "砂糖（白砂或二砂）",
+            "amount": 60,
+            "unit": "克"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "綠豆洗淨，挑掉破損的豆子。可先泡水 1 小時（或泡過瀝乾後冷凍一晚），更容易開花。"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "內鍋放入綠豆與水。",
+          "外鍋加 2 杯水，煮到開關跳起，再悶 20 分鐘。",
+          "若綠豆還沒開花軟爛，外鍋再加 1 杯水煮第二輪。",
+          "豆子軟了才趁熱加糖拌勻。可熱喝，或冰鎮當夏日消暑甜湯。"
+        ]
+      }
+    ]
+  }
+}

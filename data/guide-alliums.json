@@ -110,6 +110,13 @@
           "unitCode": "PCS",
           "en": { "name": "Chili", "alt": "辣椒 / 朝天椒", "desc": "Fresh red or green chilies for heat and color — sliced into stir-fries, sauces and pickles.", "tip": "Green or red, same method — keep them away from water. Cut off the stems, roll them up in paper towel, put them in a plastic bag with the air squeezed out and refrigerate; they stay firm for two weeks instead of rotting." },
           "zh": { "name": "辣椒", "alt": "朝天椒 / 青辣椒", "desc": "新鮮紅、青辣椒，切片入熱炒、醬料與醃漬，增辣添色。", "tip": "青、紅辣椒作法相同——不碰水。先切除蒂頭，用廚房紙巾捲好裝進塑膠袋、擠出空氣冷藏，放兩週依然硬挺不爛。" }
+        },
+        {
+          "pantryCode": "CELERY",
+          "shelfLife": { "fridge": 14, "freezer": 30 },
+          "unitCode": "BUNCH",
+          "en": { "name": "Chinese celery", "alt": "芹菜 / 中國芹菜", "desc": "Thin, aromatic Taiwanese celery — chopped over soups, fish-ball soup and steamed dishes, or stir-fried with squid and dried tofu.", "tip": ["Don't wash before storing. Wrap the bunch in paper towel, put it in a bag and stand it upright in the fridge door — about two weeks.", "Chop the extras and freeze them flat in a bag; break off a pinch to sprinkle straight into soup.", "The leaves are edible and even more fragrant — add them to soup or scrambled egg instead of throwing them away."] },
+          "zh": { "name": "芹菜", "alt": "", "desc": "細長香氣濃的台灣芹菜——切末撒在湯品、魚丸湯與蒸菜上，或與花枝、豆干同炒。", "tip": ["保存前不洗，整把用紙巾包好裝袋，直立放在冰箱門邊，約可放兩週。", "用不完的切末後平鋪裝袋冷凍，煮湯時直接剝一小撮撒入即可。", "芹菜葉可以吃而且更香——加進湯裡或炒蛋，別丟掉。"] }
         }
       ]
     }

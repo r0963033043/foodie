@@ -1,8 +1,8 @@
 {
   "chefInitial": "C",
   "servings": 4,
-  "main": [],
-  "uses": [],
+  "main": ["RED_BEANS"],
+  "uses": ["RED_BEANS", "SUGAR", "SALT", "TANGYUAN"],
   "category": "DESSERT",
   "cookware": ["STOVE", "STEAMER"],
   "en": {

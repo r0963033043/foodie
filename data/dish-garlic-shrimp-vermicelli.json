@@ -1,0 +1,179 @@
+{
+  "chefInitial": "C",
+  "servings": 2,
+  "main": [
+    "SHRIMP"
+  ],
+  "uses": [
+    "SHRIMP",
+    "GLASS_NOODLES",
+    "GARLIC",
+    "SCALLIONS",
+    "SOY_SAUCE",
+    "OYSTER_SAUCE",
+    "RICE_WINE",
+    "COOKING_OIL"
+  ],
+  "category": "MEAT",
+  "cookware": "STEAMER",
+  "en": {
+    "name": "Steamed Garlic Shrimp on Glass Noodles (蒜蓉粉絲蒸蝦)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "Shrimp",
+            "amount": 10,
+            "unit": "pcs"
+          },
+          {
+            "name": "Glass noodles",
+            "amount": 1,
+            "unit": "bundle"
+          },
+          {
+            "name": "Garlic",
+            "amount": 8,
+            "unit": "cloves"
+          },
+          {
+            "name": "Scallion",
+            "amount": 1,
+            "unit": "stalk"
+          },
+          {
+            "name": "Cooking oil",
+            "amount": 2,
+            "unit": "tbsp"
+          }
+        ]
+      }
+    ],
+    "sauce": [
+      {
+        "name": "Soy sauce",
+        "amount": 1,
+        "unit": "tbsp"
+      },
+      {
+        "name": "Oyster sauce",
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Sugar",
+        "amount": 0.5,
+        "unit": "tsp"
+      },
+      {
+        "name": "Rice wine",
+        "amount": 1,
+        "unit": "tsp"
+      },
+      {
+        "name": "Water",
+        "amount": 2,
+        "unit": "tbsp"
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Soak the glass noodles in water for 10 minutes, drain and cut into shorter lengths.",
+          "Cut the shrimp open along the back (leave the tail on), devein, and flatten slightly.",
+          "Mince the garlic. Fry half of it in the oil over low heat until pale golden, then stir in the raw half (金銀蒜). Mix the sauce ingredients."
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "Spread the noodles on a plate and pour the sauce over them; arrange the shrimp on top and spoon the garlic oil onto each shrimp.",
+          "Add 0.5 cup of water to the outer pot and steam until the switch pops up (about 8–10 minutes); take it out right away so the shrimp stay tender.",
+          "Scatter with chopped scallion and serve — the noodles soak up all the juices."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "蒜蓉粉絲蒸蝦",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "蝦子",
+            "amount": 10,
+            "unit": "隻"
+          },
+          {
+            "name": "冬粉",
+            "amount": 1,
+            "unit": "把"
+          },
+          {
+            "name": "蒜頭",
+            "amount": 8,
+            "unit": "瓣"
+          },
+          {
+            "name": "蔥",
+            "amount": 1,
+            "unit": "支"
+          },
+          {
+            "name": "食用油",
+            "amount": 2,
+            "unit": "大匙"
+          }
+        ]
+      }
+    ],
+    "sauce": [
+      {
+        "name": "醬油",
+        "amount": 1,
+        "unit": "大匙"
+      },
+      {
+        "name": "蠔油",
+        "amount": 1,
+        "unit": "茶匙"
+      },
+      {
+        "name": "砂糖",
+        "amount": 0.5,
+        "unit": "茶匙"
+      },
+      {
+        "name": "米酒",
+        "amount": 1,
+        "unit": "茶匙"
+      },
+      {
+        "name": "水",
+        "amount": 2,
+        "unit": "大匙"
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "冬粉泡水 10 分鐘，瀝乾剪短。",
+          "蝦子從背部剖開（保留尾巴），挑去腸泥並稍微壓平。",
+          "蒜頭切末，一半用油小火炒到淡金黃，再拌入另一半生蒜（金銀蒜）。醬汁材料調勻。"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "冬粉鋪在盤底、淋上醬汁，排上蝦子，每隻蝦背放上金銀蒜油。",
+          "外鍋加半杯水，蒸到開關跳起（約 8～10 分鐘）立刻取出，蝦肉才會嫩。",
+          "撒上蔥花即可——冬粉吸飽湯汁最好吃。"
+        ]
+      }
+    ]
+  }
+}

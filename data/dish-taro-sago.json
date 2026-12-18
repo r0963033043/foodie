@@ -1,0 +1,129 @@
+{
+  "chefInitial": "C",
+  "servings": 4,
+  "main": [
+    "TARO",
+    "SAGO"
+  ],
+  "uses": [
+    "TARO",
+    "SAGO",
+    "COCONUT_MILK",
+    "MILK",
+    "SUGAR"
+  ],
+  "category": "DESSERT",
+  "cookware": "STEAMER",
+  "en": {
+    "name": "Taro Sago with Coconut Milk (芋頭西米露)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "Taro",
+            "amount": 300,
+            "unit": "g"
+          },
+          {
+            "name": "Sago pearls",
+            "amount": 50,
+            "unit": "g"
+          },
+          {
+            "name": "Water",
+            "amount": 600,
+            "unit": "ml"
+          },
+          {
+            "name": "Sugar",
+            "amount": 50,
+            "unit": "g"
+          },
+          {
+            "name": "Coconut milk",
+            "amount": 200,
+            "unit": "ml"
+          },
+          {
+            "name": "Milk",
+            "amount": 200,
+            "unit": "ml"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Peel the taro (wear gloves) and cut into small cubes."
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "Put the taro, water and sugar into the inner pot. Add 1.5 cups of water to the outer pot and cook until the switch pops up; rest 10 minutes. Mash a few cubes into the liquid to thicken it.",
+          "Meanwhile cook the sago in a pot of boiling water for about 10 minutes until only a white dot remains, cover off the heat for 10 minutes until clear, then rinse in cold water.",
+          "Stir the coconut milk, milk and sago into the taro. Serve warm, or chill for a few hours."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "芋頭西米露",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "芋頭",
+            "amount": 300,
+            "unit": "克"
+          },
+          {
+            "name": "西谷米",
+            "amount": 50,
+            "unit": "克"
+          },
+          {
+            "name": "水",
+            "amount": 600,
+            "unit": "毫升"
+          },
+          {
+            "name": "砂糖",
+            "amount": 50,
+            "unit": "克"
+          },
+          {
+            "name": "椰奶",
+            "amount": 200,
+            "unit": "毫升"
+          },
+          {
+            "name": "鮮奶",
+            "amount": 200,
+            "unit": "毫升"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "芋頭去皮（戴手套）切小丁。"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "內鍋放入芋頭、水與糖，外鍋加 1.5 杯水煮到開關跳起，再悶 10 分鐘；壓碎幾塊芋頭讓湯變濃稠。",
+          "同時另起一鍋滾水煮西谷米約 10 分鐘至只剩小白點，熄火蓋上悶 10 分鐘至透明，再沖冷水。",
+          "芋頭湯拌入椰奶、鮮奶與西谷米。可熱吃，或冰幾小時更好吃。"
+        ]
+      }
+    ]
+  }
+}

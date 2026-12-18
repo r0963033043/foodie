@@ -1,0 +1,116 @@
+{
+  "chefInitial": "C",
+  "servings": 4,
+  "main": [
+    "DRIED_LONGAN",
+    "RED_DATES"
+  ],
+  "uses": [
+    "DRIED_LONGAN",
+    "RED_DATES",
+    "GOJI",
+    "BROWN_SUGAR"
+  ],
+  "category": "DESSERT",
+  "cookware": "STEAMER",
+  "en": {
+    "name": "Longan & Red Date Tea (桂圓紅棗茶)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "Dried longan",
+            "amount": 50,
+            "unit": "g"
+          },
+          {
+            "name": "Red dates",
+            "amount": 10,
+            "unit": "pcs"
+          },
+          {
+            "name": "Goji berries",
+            "amount": 1,
+            "unit": "tbsp"
+          },
+          {
+            "name": "Water",
+            "amount": 1000,
+            "unit": "ml"
+          },
+          {
+            "name": "Brown sugar",
+            "text": "to taste (optional)"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Rinse the longan and red dates; slit each date so its sweetness comes out."
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "Put the longan, red dates and water into the inner pot.",
+          "Add 1.5 cups of water to the outer pot and cook until the switch pops up; rest 15 minutes.",
+          "Add the goji berries and taste before adding any sugar — the longan is already sweet."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "桂圓紅棗茶",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "桂圓肉",
+            "amount": 50,
+            "unit": "克"
+          },
+          {
+            "name": "紅棗",
+            "amount": 10,
+            "unit": "顆"
+          },
+          {
+            "name": "枸杞",
+            "amount": 1,
+            "unit": "大匙"
+          },
+          {
+            "name": "水",
+            "amount": 1000,
+            "unit": "毫升"
+          },
+          {
+            "name": "黑糖",
+            "text": "適量（可省略）"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "桂圓、紅棗沖洗；紅棗劃一刀，甜味才出得來。"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "內鍋放入桂圓、紅棗與水。",
+          "外鍋加 1.5 杯水，煮到開關跳起再悶 15 分鐘。",
+          "加入枸杞，先試味道再決定要不要加糖——桂圓本身就很甜。"
+        ]
+      }
+    ]
+  }
+}

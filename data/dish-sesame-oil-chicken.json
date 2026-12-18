@@ -1,0 +1,139 @@
+{
+  "chefInitial": "C",
+  "servings": 4,
+  "main": [
+    "CHICKEN_DRUMSTICK"
+  ],
+  "uses": [
+    "CHICKEN_DRUMSTICK",
+    "GINGER",
+    "SESAME_OIL",
+    "RICE_WINE",
+    "GOJI"
+  ],
+  "category": [
+    "TONIC",
+    "SOUP"
+  ],
+  "cookware": "STEAMER",
+  "en": {
+    "name": "Sesame Oil Chicken (麻油雞)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "Chicken drumsticks, chopped",
+            "amount": 600,
+            "unit": "g"
+          },
+          {
+            "name": "Mature ginger (老薑), sliced with skin",
+            "amount": 60,
+            "unit": "g"
+          },
+          {
+            "name": "Dark sesame oil (黑麻油)",
+            "amount": 3,
+            "unit": "tbsp"
+          },
+          {
+            "name": "Rice wine",
+            "amount": 600,
+            "unit": "ml"
+          },
+          {
+            "name": "Water",
+            "amount": 300,
+            "unit": "ml"
+          },
+          {
+            "name": "Goji berries",
+            "text": "a small handful (optional)"
+          },
+          {
+            "name": "Salt",
+            "text": "optional"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Scrub the ginger and slice it thickly with the skin on; pat the chicken dry."
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "In a pan, heat the sesame oil over LOW heat and fry the ginger slowly until the edges curl and turn dry — high heat makes sesame oil bitter.",
+          "Add the chicken and stir-fry until the surface turns white, then transfer everything to the inner pot with the rice wine and water.",
+          "Add 2 cups of water to the outer pot and cook until the switch pops up; rest 10 minutes and add the goji berries.",
+          "Traditionally no salt is added — taste first. The covered rice cooker keeps most of the alcohol; for a milder version, boil the wine in the pan uncovered for a few minutes before transferring."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "麻油雞",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "棒棒腿（剁塊）",
+            "amount": 600,
+            "unit": "克"
+          },
+          {
+            "name": "老薑（帶皮切片）",
+            "amount": 60,
+            "unit": "克"
+          },
+          {
+            "name": "黑麻油",
+            "amount": 3,
+            "unit": "大匙"
+          },
+          {
+            "name": "米酒",
+            "amount": 600,
+            "unit": "毫升"
+          },
+          {
+            "name": "水",
+            "amount": 300,
+            "unit": "毫升"
+          },
+          {
+            "name": "枸杞",
+            "text": "一小把（可省略）"
+          },
+          {
+            "name": "鹽",
+            "text": "可省略"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "老薑刷洗乾淨，帶皮切厚片；雞肉擦乾。"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "鍋中倒入黑麻油，以「小火」慢慢煸老薑，煸到邊緣捲起、乾香——大火會讓麻油變苦。",
+          "放入雞肉炒到表面變白，連同米酒和水一起移到內鍋。",
+          "外鍋加 2 杯水，煮到開關跳起，悶 10 分鐘後加入枸杞。",
+          "傳統上不加鹽，先試味道。電鍋蓋著煮酒精會保留較多；想要酒味淡一點，可先在炒鍋中開蓋把酒煮滾幾分鐘再移入電鍋。"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "chefInitial": "C",
+  "servings": 4,
+  "main": [
+    "PORK_RIBS"
+  ],
+  "uses": [
+    "PORK_RIBS",
+    "HERBAL_PACK",
+    "RED_DATES",
+    "GOJI",
+    "RICE_WINE",
+    "SALT"
+  ],
+  "category": [
+    "TONIC",
+    "SOUP"
+  ],
+  "cookware": "STEAMER",
+  "en": {
+    "name": "Herbal Pork Rib Soup (藥燉排骨)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "Pork ribs",
+            "amount": 600,
+            "unit": "g"
+          },
+          {
+            "name": "藥燉排骨 herbal pack (當歸, 川芎, 熟地, 黃耆…)",
+            "amount": 1,
+            "unit": "pack"
+          },
+          {
+            "name": "Red dates",
+            "amount": 6,
+            "unit": "pcs"
+          },
+          {
+            "name": "Goji berries",
+            "amount": 1,
+            "unit": "tbsp"
+          },
+          {
+            "name": "Rice wine",
+            "amount": 100,
+            "unit": "ml"
+          },
+          {
+            "name": "Water",
+            "amount": 1500,
+            "unit": "ml"
+          },
+          {
+            "name": "Salt",
+            "text": "to taste"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Blanch the ribs in boiling water for 2 minutes and rinse off the scum.",
+          "Rinse the herbs quickly; slit the red dates."
+        ]
+      },
+      {
+        "phase": "Start cook",
+        "items": [
+          "Put the ribs, herbs, red dates, rice wine and water into the inner pot.",
+          "Add 2 cups of water to the outer pot and cook until the switch pops up; add 1 more cup and cook a second round so the ribs turn tender and the broth darkens.",
+          "Add the goji berries and rest 10 minutes; season with a little salt."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "藥燉排骨",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "排骨",
+            "amount": 600,
+            "unit": "克"
+          },
+          {
+            "name": "藥燉排骨藥包（當歸、川芎、熟地、黃耆…）",
+            "amount": 1,
+            "unit": "包"
+          },
+          {
+            "name": "紅棗",
+            "amount": 6,
+            "unit": "顆"
+          },
+          {
+            "name": "枸杞",
+            "amount": 1,
+            "unit": "大匙"
+          },
+          {
+            "name": "米酒",
+            "amount": 100,
+            "unit": "毫升"
+          },
+          {
+            "name": "水",
+            "amount": 1500,
+            "unit": "毫升"
+          },
+          {
+            "name": "鹽",
+            "text": "適量"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "排骨放入滾水汆燙 2 分鐘，沖掉浮沫。",
+          "藥材快速沖洗；紅棗劃一刀。"
+        ]
+      },
+      {
+        "phase": "開始烹煮",
+        "items": [
+          "內鍋放入排骨、藥材、紅棗、米酒與水。",
+          "外鍋加 2 杯水，煮到開關跳起；外鍋再加 1 杯水煮第二輪，排骨更軟、湯色更深。",
+          "加入枸杞悶 10 分鐘，最後加少許鹽調味。"
+        ]
+      }
+    ]
+  }
+}
