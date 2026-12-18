@@ -1,0 +1,303 @@
+{
+  "chefInitial": "C",
+  "servings": 2,
+  "main": [
+    "RICE"
+  ],
+  "uses": [
+    "RICE",
+    "EGGS",
+    "GROUND_PORK",
+    "CORN",
+    "SCALLIONS"
+  ],
+  "cookware": [
+    "STEAMER",
+    "RICE_COOKER",
+    "STOVE"
+  ],
+  "en": {
+    "name": "Rice Congee (稀飯)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          {
+            "name": "Rice (1 rice cup ≈ 180 ml)",
+            "amount": 1,
+            "unit": "rice cup"
+          },
+          {
+            "name": "Water",
+            "amount": 8,
+            "unit": "rice cups",
+            "alt": {
+              "amount": 1440,
+              "unit": "ml"
+            },
+            "byCookware": {
+              "STOVE": {
+                "amount": 10,
+                "alt": {
+                  "amount": 1800,
+                  "unit": "ml"
+                }
+              }
+            }
+          },
+          {
+            "name": "Water — 電鍋 outer pot",
+            "text": "2 rice cups (360 ml)",
+            "cookware": "STEAMER"
+          },
+          {
+            "name": "Salt",
+            "text": "to taste"
+          }
+        ]
+      },
+      {
+        "group": "Add-ins (optional)",
+        "items": [
+          {
+            "name": "Century egg (皮蛋), diced",
+            "amount": 1,
+            "unit": "pcs"
+          },
+          {
+            "name": "Egg, beaten",
+            "amount": 1,
+            "unit": "pcs"
+          },
+          {
+            "name": "Ground pork",
+            "amount": 100,
+            "unit": "g"
+          },
+          {
+            "name": "Canned corn, drained",
+            "amount": 0.5,
+            "unit": "can"
+          },
+          {
+            "name": "Scallion, chopped",
+            "text": "for garnish"
+          }
+        ]
+      },
+      {
+        "group": "On the side",
+        "items": [
+          {
+            "name": "Pork floss (肉鬆)",
+            "text": "to taste"
+          },
+          {
+            "name": "Canned gluten (麵筋)",
+            "text": "to taste"
+          },
+          {
+            "name": "Pickled cucumber, fermented tofu, etc.",
+            "text": "to taste"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Rinse the rice 2–3 times. Soaking it for 30 minutes makes the congee softer and faster to cook.",
+          "If adding ground pork, mix it with a little soy sauce, white pepper and cornstarch",
+          "Drain the canned corn",
+          "peel and dice the century egg.",
+          "Beat the egg."
+        ]
+      },
+      {
+        "cookware": "STOVE",
+        "phase": "Start cook",
+        "items": [
+          "Water per 1 rice cup of rice (the stove loses water to evaporation): thick 8 cups · medium 10 cups · thin 12–15 cups.",
+          "Put the rice and water in a pot and bring to a boil on high heat.",
+          "Lower to a gentle simmer, leave the lid ajar, and cook for 30–40 minutes. Stir the bottom now and then so it doesn't stick, until the grains burst and the congee turns creamy. If it gets too thick, add hot water.",
+          "If adding corn and ground pork, put them in for the last 10 minutes and break up the pork while stirring. Add the century egg in the last 2–3 minutes.",
+          "For egg-drop congee, drizzle in the beaten egg at the very end, wait a few seconds, then stir gently into ribbons."
+        ]
+      },
+      {
+        "cookware": "RICE_COOKER",
+        "phase": "Start cook",
+        "items": [
+          "Water per 1 rice cup of rice (little evaporation): thick 7 cups · medium 8 cups · thin 10 cups — or fill to the porridge (粥) line on the inner pot.",
+          "Put the rice and water in the inner pot and cook on the porridge (粥) setting.",
+          "If adding corn and ground pork, put them in at the start, and stir to break up the pork once the cooker finishes.",
+          "Stir in the century egg and let it sit on keep-warm for 5 minutes.",
+          "For egg-drop congee, drizzle in the beaten egg along with the century egg, close the lid for 1–2 minutes, then stir gently."
+        ]
+      },
+      {
+        "cookware": "STEAMER",
+        "phase": "Start cook",
+        "items": [
+          "Inner pot, water per 1 rice cup of rice: thick 6 cups · medium 8 cups · thin 10 cups. Outer pot: 2 cups of water.",
+          "Put the rice and water (and the corn and ground pork, if using) in the inner pot, add 2 cups of water to the outer pot, and switch on.",
+          "When it clicks off, stir and break up the pork. For softer, creamier congee, add 1 more cup of water to the outer pot and cook another round.",
+          "Stir in the century egg, cover, and let it rest for 20–30 minutes without opening the lid, so the grains fully burst.",
+          "For egg-drop congee, drizzle in the beaten egg along with the century egg and stir gently while still hot."
+        ]
+      },
+      {
+        "phase": "Serve",
+        "items": [
+          "Season with salt if you like and scatter scallion on top. Plain congee can stay unsalted.",
+          "Serve with pork floss, canned gluten, or other side dishes."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "稀飯",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          {
+            "name": "白米（1 米杯 ≈ 180 毫升）",
+            "amount": 1,
+            "unit": "米杯",
+            "alt": {
+              "amount": 180,
+              "unit": "毫升"
+            }
+          },
+          {
+            "name": "水",
+            "amount": 8,
+            "unit": "米杯",
+            "alt": {
+              "amount": 1440,
+              "unit": "毫升"
+            },
+            "byCookware": {
+              "STOVE": {
+                "amount": 10,
+                "alt": {
+                  "amount": 1800,
+                  "unit": "毫升"
+                }
+              }
+            }
+          },
+          {
+            "name": "水－電鍋外鍋",
+            "text": "2 米杯（360 毫升）",
+            "cookware": "STEAMER"
+          },
+          {
+            "name": "鹽",
+            "text": "適量"
+          }
+        ]
+      },
+      {
+        "group": "加料（可選）",
+        "items": [
+          {
+            "name": "皮蛋（切丁）",
+            "amount": 1,
+            "unit": "顆"
+          },
+          {
+            "name": "雞蛋（打散）",
+            "amount": 1,
+            "unit": "顆"
+          },
+          {
+            "name": "絞肉",
+            "amount": 100,
+            "unit": "克"
+          },
+          {
+            "name": "玉米粒（罐頭，瀝乾）",
+            "amount": 0.5,
+            "unit": "罐"
+          },
+          {
+            "name": "蔥花",
+            "text": "裝飾用"
+          }
+        ]
+      },
+      {
+        "group": "配菜",
+        "items": [
+          {
+            "name": "肉鬆",
+            "text": "適量"
+          },
+          {
+            "name": "麵筋（罐頭）",
+            "text": "適量"
+          },
+          {
+            "name": "醬瓜、豆腐乳等",
+            "text": "適量"
+          }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "白米洗 2～3 次。先泡水 30 分鐘，煮出來更綿、也更快熟。",
+          "若加絞肉，先以少許醬油、白胡椒與太白粉抓勻",
+          "玉米罐頭瀝乾",
+          "皮蛋剝殼切丁",
+          "雞蛋打散。"
+        ]
+      },
+      {
+        "cookware": "STOVE",
+        "phase": "開始烹煮",
+        "items": [
+          "每 1 米杯米的水量（爐火會蒸發，水要多）：濃稠 8 杯．一般 10 杯．稀 12～15 杯。",
+          "米與水入鍋，大火煮滾。",
+          "轉小火，鍋蓋留縫，熬煮 30～40 分鐘。期間不時攪拌鍋底以免黏鍋，煮到米粒開花、粥體濃稠；太稠可加熱水調整。",
+          "若加玉米與絞肉，最後 10 分鐘下鍋，邊攪邊把絞肉撥散；皮蛋最後 2～3 分鐘再加入。",
+          "想做蛋花粥，最後關火前淋入蛋液，等幾秒再輕輕攪成蛋花。"
+        ]
+      },
+      {
+        "cookware": "RICE_COOKER",
+        "phase": "開始烹煮",
+        "items": [
+          "每 1 米杯米的水量（幾乎不蒸發）：濃稠 7 杯．一般 8 杯．稀 10 杯；或直接加到內鍋的「粥」刻度。",
+          "米與水放入內鍋，選「煮粥」模式。",
+          "若加玉米與絞肉，一開始就放入；煮好後攪拌把絞肉撥散。",
+          "拌入皮蛋，保溫燜 5 分鐘。",
+          "想做蛋花粥，拌入皮蛋時一起淋入蛋液，蓋上燜 1～2 分鐘再輕輕拌開。"
+        ]
+      },
+      {
+        "cookware": "STEAMER",
+        "phase": "開始烹煮",
+        "items": [
+          "內鍋每 1 米杯米的水量：濃稠 6 杯．一般 8 杯．稀 10 杯。外鍋放 2 杯水。",
+          "米、水（及玉米、絞肉，若有）放入內鍋，外鍋加 2 杯水，按下開關。",
+          "開關跳起後攪拌一下、把絞肉撥散。想更綿，外鍋再加 1 杯水再跳一次。",
+          "拌入皮蛋，蓋上鍋蓋不開蓋燜 20～30 分鐘，讓米粒完全開花。",
+          "想做蛋花粥，拌入皮蛋時一起淋入蛋液，趁熱輕輕拌開。"
+        ]
+      },
+      {
+        "phase": "盛盤",
+        "items": [
+          "依喜好加鹽調味、撒上蔥花。白粥也可以不加鹽。",
+          "搭配肉鬆、麵筋或其他配菜享用。"
+        ]
+      }
+    ]
+  }
+}

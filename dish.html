@@ -32,7 +32,7 @@
   </section>
 
   <!-- Sauce -->
-  <section class="card">
+  <section class="card" id="sauceCard">
     <h2><span class="ic">🥢</span> <span id="sauceTitle"></span></h2>
     <ul class="list" id="sauceBody"></ul>
   </section>
@@ -109,11 +109,21 @@
     // Quantity text for an item, scaled by the current serving factor.
     function qtyText(it, factor) {
       if (it.amount == null) return it.text || "";
-      return fmtAmount(it.amount * factor) + (it.unit ? " " + it.unit : "");
+      const main = fmtAmount(it.amount * factor) + (it.unit ? " " + it.unit : "");
+      // Optional second measure, e.g. rice cups + ml: { alt: { amount, unit } }.
+      if (!it.alt) return main;
+      const alt = fmtAmount(it.alt.amount * factor) + (it.alt.unit ? " " + it.alt.unit : "");
+      return lang === "zh" ? main + "（" + alt + "）" : main + " (" + alt + ")";
     }
 
-    function rows(parent, items, factor) {
+    // Items may depend on the chosen cookware: `cookware: "CODE"` shows an item
+    // only for that choice; `byCookware: { CODE: { amount, alt, … } }` overrides
+    // its fields for that choice (e.g. more water on the stove than in a cooker).
+    function rows(parent, items, factor, activeCookware) {
       items.forEach(function (it) {
+        if (it.cookware != null && it.cookware !== activeCookware) return;
+        const o = it.byCookware && it.byCookware[activeCookware];
+        if (o) it = Object.assign({}, it, o);
         const li = el("li");
         li.appendChild(el("span", null, it.name));
         li.appendChild(el("span", "qty", qtyText(it, factor)));
@@ -147,6 +157,7 @@
       const cookwareLabel = function (code) {
         return (cookwareNames[lang] && cookwareNames[lang][code]) || code;
       };
+      const activeCookware = cookwareCodes[cookwareIndex];
       const pick = $("cookwarePick");
       pick.innerHTML = "";
       if (cookwareCodes.length === 1) {
@@ -184,14 +195,16 @@
       L.ingredients.forEach(function (g) {
         ing.appendChild(el("div", "group-label", g.group));
         const ul = el("ul", "list");
-        rows(ul, g.items, factor);
+        rows(ul, g.items, factor, activeCookware);
         ing.appendChild(ul);
       });
 
-      // Sauce (scaled)
+      // Sauce (scaled) — optional: hide the card when a dish has none.
       const sauce = $("sauceBody");
       sauce.innerHTML = "";
-      rows(sauce, L.sauce, factor);
+      const sauceItems = L.sauce || [];
+      $("sauceCard").hidden = sauceItems.length === 0;
+      rows(sauce, sauceItems, factor, activeCookware);
 
       // Links — web & YouTube search for the dish recipe.
       const links = $("linksBody");
@@ -210,7 +223,6 @@
       const steps = $("stepsBody");
       steps.innerHTML = "";
       let offset = 0;
-      const activeCookware = cookwareCodes[cookwareIndex];
       L.steps.filter(function (phase) {
         return phase.cookware == null || phase.cookware === activeCookware;
       }).forEach(function (phase) {
