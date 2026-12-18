@@ -3,6 +3,7 @@
   "servings": 2,
   "main": ["LEAFY_GREENS"],
   "uses": ["LEAFY_GREENS", "GARLIC", "SOY_SAUCE"],
+  "category": "VEG",
   "cookware": "STEAMER",
   "en": {
     "name": "Garlic Sweet Potato Leaves, Rice-Cooker Steamed",

@@ -3,6 +3,7 @@
   "servings": 4,
   "main": ["BEEF_TOMATO"],
   "uses": ["BEEF_TOMATO", "ONIONS"],
+  "category": "SOUP",
   "cookware": "STEAMER",
   "en": {
     "name": "Tomato & Fish Slice Soup",

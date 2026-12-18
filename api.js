@@ -49,10 +49,11 @@
       .then(function (d) { cache[id] = d; return d; });
   }
 
-  // List all dishes as { id, name: { en, zh }, main, uses, cookware }, pulled
+  // List all dishes as { id, name: { en, zh }, main, uses, cookware, category }, pulled
   // from each file. `uses` is the language-neutral list of pantry-item codes a
   // dish needs (ingredients.html suggests what you can cook); `cookware` is the
-  // list of cookware codes a dish uses (recipe.html filters by it).
+  // list of cookware codes a dish uses and `category` its category codes
+  // (data/categories.json); recipe.html filters by both.
   function listDishes() {
     return getDishIds().then(function (ids) {
       return Promise.all(ids.map(function (id) {
@@ -66,7 +67,9 @@
             name: { en: d.en.name, zh: d.zh.name },
             main: (d.main || []).slice(),
             uses: (d.uses || []).slice(),
-            cookware: cookware
+            cookware: cookware,
+            category: Array.isArray(d.category)
+              ? d.category.slice() : (d.category ? [d.category] : [])
           };
         });
       }));

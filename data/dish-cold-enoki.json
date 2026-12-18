@@ -3,6 +3,7 @@
   "servings": 3,
   "main": [],
   "uses": ["ONIONS", "GARLIC", "SCALLIONS", "SOY_SAUCE"],
+  "category": ["VEG", "SIDE"],
   "cookware": "STEAMER",
   "en": {
     "name": "Cold-Dressed Enoki Mushrooms",

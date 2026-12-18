@@ -1,0 +1,122 @@
+{
+  "chefInitial": "C",
+  "servings": 4,
+  "main": [],
+  "uses": [],
+  "category": "DESSERT",
+  "cookware": ["STOVE", "STEAMER"],
+  "en": {
+    "name": "Red Bean Soup (紅豆湯)",
+    "ingredients": [
+      {
+        "group": "Base",
+        "items": [
+          { "name": "Red beans (adzuki)", "amount": 300, "unit": "g" },
+          { "name": "Water", "amount": 1500, "unit": "ml", "byCookware": { "STEAMER": { "amount": 1200 } } },
+          { "name": "Water — 電鍋 outer pot", "text": "2 rice cups × 2 rounds", "cookware": "STEAMER" },
+          { "name": "Raw cane sugar (二砂) or rock sugar", "amount": 100, "unit": "g" },
+          { "name": "Salt", "text": "a pinch" }
+        ]
+      },
+      {
+        "group": "Add-ins (optional)",
+        "items": [
+          { "name": "Glutinous rice balls (湯圓)", "text": "to taste" },
+          { "name": "Taro balls (芋圓)", "text": "to taste" },
+          { "name": "Dried tangerine peel (陳皮)", "amount": 1, "unit": "pcs" }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "Preparatory work",
+        "items": [
+          "Rinse the red beans and pick out any broken ones.",
+          "Soak in plenty of water for 4–8 hours (in the fridge in summer), then drain. For softer beans in less time, freeze the soaked beans overnight and cook them straight from frozen."
+        ]
+      },
+      {
+        "cookware": "STOVE",
+        "phase": "Start cook",
+        "items": [
+          "Put the beans and water (and the tangerine peel, if using) in a pot and bring to a boil on high heat.",
+          "Cover, lower to a gentle simmer, and cook for 60–90 minutes, stirring now and then, until the beans split and crush easily between your fingers. Top up with hot water if it gets too thick.",
+          "Only once the beans are soft, stir in the sugar and the pinch of salt, and simmer another 5 minutes. Adding sugar too early keeps the beans hard."
+        ]
+      },
+      {
+        "cookware": "STEAMER",
+        "phase": "Start cook",
+        "items": [
+          "Put the beans and water (and the tangerine peel, if using) in the inner pot. Add 2 rice cups of water to the outer pot and switch on.",
+          "When it clicks off, leave the lid on for 30 minutes, then add another 2 rice cups of water to the outer pot and cook a second round.",
+          "Check that the beans crush easily; if not, add 1 more cup to the outer pot and go again. Then stir in the sugar and the pinch of salt and let it sit on keep-warm for 10 minutes."
+        ]
+      },
+      {
+        "phase": "Serve",
+        "items": [
+          "Cook the rice balls or taro balls separately in boiling water until they float, then add them to the soup.",
+          "Serve hot, or chill it in summer."
+        ]
+      }
+    ]
+  },
+  "zh": {
+    "name": "紅豆湯",
+    "ingredients": [
+      {
+        "group": "基底",
+        "items": [
+          { "name": "紅豆", "amount": 300, "unit": "克" },
+          { "name": "水", "amount": 1500, "unit": "毫升", "byCookware": { "STEAMER": { "amount": 1200 } } },
+          { "name": "水－電鍋外鍋", "text": "2 米杯 × 2 次", "cookware": "STEAMER" },
+          { "name": "二砂或冰糖", "amount": 100, "unit": "克" },
+          { "name": "鹽", "text": "一小撮" }
+        ]
+      },
+      {
+        "group": "加料（可選）",
+        "items": [
+          { "name": "湯圓", "text": "適量" },
+          { "name": "芋圓", "text": "適量" },
+          { "name": "陳皮", "amount": 1, "unit": "片" }
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "phase": "前置作業",
+        "items": [
+          "紅豆洗淨，挑掉破損的豆子。",
+          "加大量的水浸泡 4～8 小時（夏天放冰箱），瀝乾。想更快煮軟，可把泡好的紅豆冷凍一晚，直接冷凍下鍋。"
+        ]
+      },
+      {
+        "cookware": "STOVE",
+        "phase": "開始烹煮",
+        "items": [
+          "紅豆與水（及陳皮，若有）入鍋，大火煮滾。",
+          "蓋上鍋蓋轉小火，煮 60～90 分鐘，期間偶爾攪拌，煮到紅豆裂開、用手指一壓就碎。太稠可加熱水。",
+          "紅豆軟了才加糖與一小撮鹽，再煮 5 分鐘。太早加糖，紅豆會煮不軟。"
+        ]
+      },
+      {
+        "cookware": "STEAMER",
+        "phase": "開始烹煮",
+        "items": [
+          "紅豆與水（及陳皮，若有）放入內鍋，外鍋加 2 米杯水，按下開關。",
+          "開關跳起後不開蓋燜 30 分鐘，外鍋再加 2 米杯水，再煮一次。",
+          "確認紅豆一壓就碎；不夠軟就外鍋再加 1 杯水再跳一次。接著拌入糖與一小撮鹽，保溫燜 10 分鐘。"
+        ]
+      },
+      {
+        "phase": "盛盤",
+        "items": [
+          "湯圓或芋圓另外用滾水煮到浮起，撈起加入紅豆湯。",
+          "趁熱享用，夏天也可以冰涼吃。"
+        ]
+      }
+    ]
+  }
+}

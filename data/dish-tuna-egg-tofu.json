@@ -3,6 +3,7 @@
   "servings": 3,
   "main": ["TOFU"],
   "uses": ["TOFU", "EGGS", "SOY_SAUCE", "SCALLIONS", "COOKING_OIL"],
+  "category": "SIDE",
   "cookware": "STEAMER",
   "en": {
     "name": "Steamed Egg Tofu with Tuna",

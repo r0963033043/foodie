@@ -3,6 +3,7 @@
   "servings": 4,
   "main": ["EGGS", "TOFU", "SOY_SAUCE"],
   "uses": ["EGGS", "TOFU", "DAIKON", "CARROT", "SHIITAKE", "GARLIC", "SOY_SAUCE", "SCALLIONS"],
+  "category": "SIDE",
   "cookware": ["STOVE", "STEAMER"],
   "en": {
     "name": "Taiwanese Braised Assortment (滷味)",

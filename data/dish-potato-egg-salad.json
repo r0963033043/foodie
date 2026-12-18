@@ -3,6 +3,7 @@
   "servings": 2,
   "main": ["POTATOES"],
   "uses": ["POTATOES", "CARROT", "EGGS"],
+  "category": "SIDE",
   "cookware": "STEAMER",
   "en": {
     "name": "Potato Egg Salad",

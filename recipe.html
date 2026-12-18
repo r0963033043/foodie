@@ -31,11 +31,20 @@
     const LANG_KEY = "foodie.lang";
     const $ = function (id) { return document.getElementById(id); };
     let ui = null;
-    let dishes = [];           // [{ id, name:{en,zh}, cookware:[code…] }] from the API
-    let cookwareNames = null;  // cookware.json: { en:{CODE:…}, zh:{CODE:…} }
-    let cookwareOrder = [];    // cookware codes present in the catalogue, in file order
+    let dishes = [];           // [{ id, name:{en,zh}, cookware:[code…], category:[code…] }]
     let lang = "en";
-    const selected = new Set(); // selected cookware codes (empty = show all)
+    // Filter dimensions: each reads a list of codes off a dish, resolves names
+    // via its own { en:{CODE:…}, zh:{CODE:…} } file, and keeps a selection.
+    // One chip per dimension at a time (AND across dimensions); none = all.
+    const DIMS = [
+      { key: "category", label: "filterCategory", file: "data/categories.json" },
+      { key: "cookware", label: "filterCookware", file: "data/cookware.json" }
+    ];
+    DIMS.forEach(function (dim) {
+      dim.names = null;          // the loaded names file
+      dim.order = [];            // codes some dish uses, in file order
+      dim.selected = new Set();
+    });
 
     function store(key, val) { try { localStorage.setItem(key, val); } catch (e) {} }
     function load(key) { try { return localStorage.getItem(key); } catch (e) { return null; } }
@@ -56,35 +65,38 @@
       $("title").textContent = t.recipesTitle;
       $("subtitle").textContent = t.recipesSubtitle;
 
-      // Cookware filter — one group of toggle chips (OR within the group; an
-      // empty selection shows everything). Codes resolve to names via
-      // cookware.json; order follows the file.
+      // One group of toggle chips per filter dimension.
       const filters = $("filters");
       filters.innerHTML = "";
-      if (cookwareOrder.length) {
+      DIMS.forEach(function (dim) {
+        if (!dim.order.length) return;
         const group = el("div", "filter-group");
-        group.appendChild(el("span", "filter-label", t.filterCookware));
-        cookwareOrder.forEach(function (code) {
-          const label = (cookwareNames[lang] && cookwareNames[lang][code]) || code;
-          const chip = el("button", "filter-chip" + (selected.has(code) ? " on" : ""), label);
+        group.appendChild(el("span", "filter-label", t[dim.label]));
+        dim.order.forEach(function (code) {
+          const label = (dim.names[lang] && dim.names[lang][code]) || code;
+          const chip = el("button", "filter-chip" + (dim.selected.has(code) ? " on" : ""), label);
           chip.type = "button";
           chip.addEventListener("click", function () {
-            if (selected.has(code)) selected.delete(code);
-            else selected.add(code);
+            // Single-select: a click picks only this chip; clicking the
+            // selected chip again clears the group (show all).
+            const was = dim.selected.has(code);
+            dim.selected.clear();
+            if (!was) dim.selected.add(code);
             render();
           });
           group.appendChild(chip);
         });
         filters.appendChild(group);
-      }
+      });
 
       const grid = $("grid");
       grid.innerHTML = "";
-      const shown = selected.size
-        ? dishes.filter(function (d) {
-            return d.cookware.some(function (c) { return selected.has(c); });
-          })
-        : dishes;
+      const shown = dishes.filter(function (d) {
+        return DIMS.every(function (dim) {
+          return !dim.selected.size ||
+            d[dim.key].some(function (c) { return dim.selected.has(c); });
+        });
+      });
       shown.forEach(function (d) {
         const card = el("a", "dish-card");
         card.href = "dish.html?id=" + encodeURIComponent(d.id);
@@ -101,22 +113,25 @@
 
     Promise.all([
       fetch("i18n.json").then(function (r) { return r.json(); }),
-      fetch("data/cookware.json").then(function (r) { return r.json(); }),
       FoodieApi.listDishes()
-    ])
+    ].concat(DIMS.map(function (dim) {
+      return fetch(dim.file).then(function (r) { return r.json(); });
+    })))
       .then(function (res) {
         ui = res[0].ui;
-        cookwareNames = res[1];
-        dishes = res[2];
+        dishes = res[1];
         lang = ui[load(LANG_KEY)] ? load(LANG_KEY) : "en";
-        // Build the chip order from the cookware file, keeping only codes that
-        // some dish actually uses.
-        const present = {};
-        dishes.forEach(function (d) {
-          d.cookware.forEach(function (c) { present[c] = true; });
-        });
-        cookwareOrder = Object.keys(cookwareNames.en).filter(function (c) {
-          return present[c];
+        // Chip order follows each names file, keeping only codes that some
+        // dish actually uses.
+        DIMS.forEach(function (dim, i) {
+          dim.names = res[2 + i];
+          const present = {};
+          dishes.forEach(function (d) {
+            d[dim.key].forEach(function (c) { present[c] = true; });
+          });
+          dim.order = Object.keys(dim.names.en).filter(function (c) {
+            return present[c];
+          });
         });
         render();
       })

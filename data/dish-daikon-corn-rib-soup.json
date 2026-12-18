@@ -3,7 +3,8 @@
   "servings": 4,
   "main": ["PORK_RIBS", "DAIKON"],
   "uses": ["PORK_RIBS", "DAIKON", "CORN"],
-  "cookware": "STOVE",
+  "category": ["MEAT", "SOUP"],
+  "cookware": ["STOVE", "STEAMER"],
   "en": {
     "name": "Daikon, Corn & Pork Rib Soup",
     "ingredients": [
@@ -14,7 +15,8 @@
           { "name": "Daikon radish", "amount": 1, "unit": "pc" },
           { "name": "Corn", "amount": 2, "unit": "ears" },
           { "name": "Ginger", "amount": 4, "unit": "slices" },
-          { "name": "Water", "amount": 2000, "unit": "ml" },
+          { "name": "Water", "amount": 2000, "unit": "ml", "byCookware": { "STEAMER": { "amount": 1500 } } },
+          { "name": "Water — 電鍋 outer pot", "text": "2 + 1 rice cups", "cookware": "STEAMER" },
           { "name": "Salt", "text": "to taste" },
           { "name": "Scallion", "text": "for garnish" }
         ]
@@ -24,17 +26,27 @@
       {
         "phase": "Preparatory work",
         "items": [
-          "Rinse the ribs, then blanch them in boiling water to draw out the scum; drain and rinse clean.",
+          "Rinse the ribs, then blanch them in boiling water to draw out the scum; drain and rinse clean. (No stove? Pour boiling water from a kettle over the ribs in a bowl, let sit 2 minutes, then rinse.)",
           "Peel the daikon and cut into large chunks. If the skin is old and thick (often the case outside Taiwan), salt-pickle the daikon first, squeeze out the water, and only then add it — this carries the bitterness away with the water instead of cooking it into the soup.",
           "Cut the corn into segments and slice the ginger."
         ]
       },
       {
+        "cookware": "STOVE",
         "phase": "Start cook",
         "items": [
           "Put the ribs, ginger, corn and daikon in a pot and add the water to cover.",
           "Bring to a boil, then lower the heat and simmer gently for 40–60 minutes, until the ribs and daikon are tender and the broth turns sweet.",
           "Season with salt to taste just before serving and scatter scallion on top."
+        ]
+      },
+      {
+        "cookware": "STEAMER",
+        "phase": "Start cook",
+        "items": [
+          "Put the ribs, ginger, corn and daikon in the inner pot and add the water to cover.",
+          "Add 2 rice cups of water to the outer pot and switch on. When it clicks off, leave the lid on for 15 minutes.",
+          "Add 1 more rice cup to the outer pot and cook a second round, until the ribs and daikon are tender. Season with salt and scatter scallion on top."
         ]
       }
     ]
@@ -49,7 +61,8 @@
           { "name": "白蘿蔔", "amount": 1, "unit": "條" },
           { "name": "玉米", "amount": 2, "unit": "支" },
           { "name": "薑", "amount": 4, "unit": "片" },
-          { "name": "水", "amount": 2000, "unit": "毫升" },
+          { "name": "水", "amount": 2000, "unit": "毫升", "byCookware": { "STEAMER": { "amount": 1500 } } },
+          { "name": "水－電鍋外鍋", "text": "2 + 1 米杯", "cookware": "STEAMER" },
           { "name": "鹽", "text": "適量" },
           { "name": "蔥", "text": "裝飾用" }
         ]
@@ -59,17 +72,27 @@
       {
         "phase": "前置作業",
         "items": [
-          "排骨洗淨，入滾水汆燙逼出血水與雜質，撈起沖洗乾淨。",
+          "排骨洗淨，入滾水汆燙逼出血水與雜質，撈起沖洗乾淨。（沒有爐火：把排骨放碗裡，倒入煮沸的熱水燙 2 分鐘再沖洗。）",
           "白蘿蔔削皮、切大塊。若蘿蔔皮較老較厚（住在海外常如此），建議先用鹽醃漬、擠乾水分後再下鍋——苦澀味會隨水分流掉，不會煮進湯裡。",
           "玉米切段，薑切片。"
         ]
       },
       {
+        "cookware": "STOVE",
         "phase": "開始烹煮",
         "items": [
           "將排骨、薑、玉米與白蘿蔔放入鍋中，加水蓋過食材。",
           "大火煮滾後轉小火，慢燉 40～60 分鐘，至排骨與蘿蔔軟透、湯頭自然回甘。",
           "起鍋前以鹽調味，撒上蔥花即可享用。"
+        ]
+      },
+      {
+        "cookware": "STEAMER",
+        "phase": "開始烹煮",
+        "items": [
+          "將排骨、薑、玉米與白蘿蔔放入內鍋，加水蓋過食材。",
+          "外鍋加 2 米杯水，按下開關；跳起後不開蓋燜 15 分鐘。",
+          "外鍋再加 1 米杯水再煮一次，至排骨與蘿蔔軟透。以鹽調味，撒上蔥花即可享用。"
         ]
       }
     ]
